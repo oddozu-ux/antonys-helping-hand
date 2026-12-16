@@ -1,0 +1,258 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Dark variants only apply under a .dark ancestor. This site is light-only. */
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------
+   Antony Helping Hand — colour tokens (soft mint / deep green / cream)
+   Every text pair below passes WCAG AA; body text pairs pass AAA.
+   Verified with .test-out/harness/contrast.mjs
+   ------------------------------------------------------------------ */
+:root {
+  /* Core palette */
+  --background: #F5FAF1;          /* very light mint */
+  --foreground: #14261A;          /* body text — 15.00:1 on background (AAA) */
+
+  --card: #FFFFFF;                /* surface / cards */
+  --card-foreground: #14261A;
+  --popover: #FFFFFF;
+  --popover-foreground: #14261A;
+
+  --primary: #1F5130;             /* deep green buttons & links */
+  --primary-foreground: #FFFFFF;  /* 9.22:1 on primary (AAA) */
+  --primary-strong: #173D24;      /* hover: 12.14:1 with white */
+
+  --secondary: #DCEFD2;           /* pale mint surface */
+  --secondary-foreground: #14261A;
+
+  --muted: #E6F2DF;               /* quiet surface */
+  --muted-foreground: #3E5546;    /* muted text — 7.65:1 on background (AA) */
+
+  --accent: #CDE8BF;              /* soft accent from the swirl */
+  --accent-foreground: #14261A;   /* 12.02:1 on soft accent (AAA) */
+  --accent-mid: #9ACB8F;          /* mid accent — decorative fills only */
+  --accent-mid-foreground: #14261A; /* 8.56:1 on mid accent (AA) */
+
+  --destructive: #B3261E;
+  --destructive-foreground: #FFFFFF; /* 6.54:1 (AA) */
+
+  --border: #6E9278;              /* visible border, 3.47:1 on white (UI) */
+  --input: #4F7560;               /* input outline, 5.19:1 on white */
+  --ring: #1F5130;                /* focus ring — same as primary */
+
+  --radius: 1rem;
+}
+
+/* Map tokens to Tailwind / shadcn utility names (bg-primary, text-muted-foreground, ...) */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-surface: var(--card);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-strong: var(--primary-strong);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-mid: var(--accent-mid);
+  --color-accent-mid-foreground: var(--accent-mid-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Atkinson Hyperlegible, loaded in app/layout.tsx via next/font/google.
+     The system stack is a robust fallback if the font cannot load. */
+  --font-sans: var(--font-atkinson), "Atkinson Hyperlegible", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: var(--font-atkinson), "Atkinson Hyperlegible", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Keep anchor targets clear of the sticky header */
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    font-size: 18px;
+    line-height: 1.6;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-atkinson), "Atkinson Hyperlegible", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--foreground);
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.25;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    text-underline-offset: 4px;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--foreground);
+  }
+}
+
+/* ------------------------------------------------------------------
+   Unlayered base rules — these always win over utility layers so the
+   18px body text, visible focus ring and reduced-motion rules can never
+   be silently overridden by a component class.
+   ------------------------------------------------------------------ */
+
+body {
+  font-size: 18px;
+  line-height: 1.6;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-atkinson), "Atkinson Hyperlegible", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 3px focus ring in the deep-green ring colour, with a small offset */
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+
+/* Skip link: off-screen until focused, then a large, clear button */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(20 38 26 / 0.28);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+/* Soft mint-to-white section backgrounds */
+.section-gradient {
+  background-color: var(--background);
+  background-image: linear-gradient(
+    180deg,
+    #CDE8BF 0%,
+    #E4F3DB 30%,
+    #F5FAF1 62%,
+    #FFFFFF 100%
+  );
+}
+
+.section-gradient-soft {
+  background-color: var(--background);
+  background-image: linear-gradient(
+    180deg,
+    #FFFFFF 0%,
+    #F0F8EB 45%,
+    #E4F3DB 100%
+  );
+}
+
+.section-gradient-reverse {
+  background-color: var(--background);
+  background-image: linear-gradient(
+    180deg,
+    #FFFFFF 0%,
+    #F5FAF1 45%,
+    #CDE8BF 100%
+  );
+}
+
+/* Respect prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}

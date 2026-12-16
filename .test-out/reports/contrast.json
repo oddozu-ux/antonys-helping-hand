@@ -1,0 +1,485 @@
+{
+  "cssPath": "C:\\dsh site builder\\app\\globals.css",
+  "cssFound": true,
+  "variables": {
+    "--background": {
+      "raw": "#F5FAF1",
+      "hex": "#F5FAF1"
+    },
+    "--foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--card": {
+      "raw": "#FFFFFF",
+      "hex": "#FFFFFF"
+    },
+    "--card-foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--popover": {
+      "raw": "#FFFFFF",
+      "hex": "#FFFFFF"
+    },
+    "--popover-foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--primary": {
+      "raw": "#1F5130",
+      "hex": "#1F5130"
+    },
+    "--primary-foreground": {
+      "raw": "#FFFFFF",
+      "hex": "#FFFFFF"
+    },
+    "--primary-strong": {
+      "raw": "#173D24",
+      "hex": "#173D24"
+    },
+    "--secondary": {
+      "raw": "#DCEFD2",
+      "hex": "#DCEFD2"
+    },
+    "--secondary-foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--muted": {
+      "raw": "#E6F2DF",
+      "hex": "#E6F2DF"
+    },
+    "--muted-foreground": {
+      "raw": "#3E5546",
+      "hex": "#3E5546"
+    },
+    "--accent": {
+      "raw": "#CDE8BF",
+      "hex": "#CDE8BF"
+    },
+    "--accent-foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--accent-mid": {
+      "raw": "#9ACB8F",
+      "hex": "#9ACB8F"
+    },
+    "--accent-mid-foreground": {
+      "raw": "#14261A",
+      "hex": "#14261A"
+    },
+    "--destructive": {
+      "raw": "#B3261E",
+      "hex": "#B3261E"
+    },
+    "--destructive-foreground": {
+      "raw": "#FFFFFF",
+      "hex": "#FFFFFF"
+    },
+    "--border": {
+      "raw": "#6E9278",
+      "hex": "#6E9278"
+    },
+    "--input": {
+      "raw": "#4F7560",
+      "hex": "#4F7560"
+    },
+    "--ring": {
+      "raw": "#1F5130",
+      "hex": "#1F5130"
+    },
+    "--radius": {
+      "raw": "1rem",
+      "hex": null
+    }
+  },
+  "namedMapping": [
+    {
+      "name": "--background",
+      "expected": "#F5FAF1",
+      "actual": "#F5FAF1",
+      "pass": true
+    },
+    {
+      "name": "--card",
+      "expected": "#FFFFFF",
+      "actual": "#FFFFFF",
+      "pass": true
+    },
+    {
+      "name": "--primary",
+      "expected": "#1F5130",
+      "actual": "#1F5130",
+      "pass": true
+    },
+    {
+      "name": "--primary-foreground",
+      "expected": "#FFFFFF",
+      "actual": "#FFFFFF",
+      "pass": true
+    },
+    {
+      "name": "--foreground",
+      "expected": "#14261A",
+      "actual": "#14261A",
+      "pass": true
+    },
+    {
+      "name": "--ring",
+      "expected": "#1F5130",
+      "actual": "#1F5130",
+      "pass": true
+    }
+  ],
+  "valuePresence": [
+    {
+      "key": "background",
+      "hex": "#F5FAF1",
+      "pass": true,
+      "detail": "--background"
+    },
+    {
+      "key": "surface",
+      "hex": "#FFFFFF",
+      "pass": true,
+      "detail": "--card, --popover, --primary-foreground, --destructive-foreground"
+    },
+    {
+      "key": "softAccent",
+      "hex": "#CDE8BF",
+      "pass": true,
+      "detail": "--accent (--accent)"
+    },
+    {
+      "key": "midAccent",
+      "hex": "#9ACB8F",
+      "pass": true,
+      "detail": "--accent-mid (--accent-mid)"
+    },
+    {
+      "key": "primary",
+      "hex": "#1F5130",
+      "pass": true,
+      "detail": "--primary, --ring"
+    },
+    {
+      "key": "foreground",
+      "hex": "#14261A",
+      "pass": true,
+      "detail": "--foreground, --card-foreground, --popover-foreground, --secondary-foreground, --accent-foreground, --accent-mid-foreground"
+    },
+    {
+      "key": "mutedText",
+      "hex": "#3E5546",
+      "pass": true,
+      "detail": "--muted-foreground (--muted-foreground)"
+    },
+    {
+      "key": "ring",
+      "hex": "#1F5130",
+      "pass": true,
+      "detail": "--primary, --ring"
+    }
+  ],
+  "pairs": [
+    {
+      "name": "foreground on background",
+      "fg": "#14261A",
+      "bg": "#F5FAF1",
+      "min": "AAA",
+      "note": "body text",
+      "ratio": 15,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "foreground on card (surface)",
+      "fg": "#14261A",
+      "bg": "#FFFFFF",
+      "min": "AAA",
+      "note": "body text on cards",
+      "ratio": 15.89,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "muted text on background",
+      "fg": "#3E5546",
+      "bg": "#F5FAF1",
+      "min": "AA",
+      "note": "muted text must pass AA on background",
+      "ratio": 7.65,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "muted text on card",
+      "fg": "#3E5546",
+      "bg": "#FFFFFF",
+      "min": "AA",
+      "note": "muted text on cards",
+      "ratio": 8.1,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "white on primary",
+      "fg": "#FFFFFF",
+      "bg": "#1F5130",
+      "min": "AAA",
+      "note": "button text",
+      "ratio": 9.22,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "foreground on soft accent",
+      "fg": "#14261A",
+      "bg": "#CDE8BF",
+      "min": "AAA",
+      "note": "body text on soft mint",
+      "ratio": 12.02,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "foreground on mid accent",
+      "fg": "#14261A",
+      "bg": "#9ACB8F",
+      "min": "AA",
+      "note": "body text on mid mint",
+      "ratio": 8.56,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "primary text on background",
+      "fg": "#1F5130",
+      "bg": "#F5FAF1",
+      "min": "AA",
+      "note": "links on page background",
+      "ratio": 8.7,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "primary text on card",
+      "fg": "#1F5130",
+      "bg": "#FFFFFF",
+      "min": "AA",
+      "note": "links on cards",
+      "ratio": 9.22,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "primary text on soft accent",
+      "fg": "#1F5130",
+      "bg": "#CDE8BF",
+      "min": "AA",
+      "note": "links on soft mint",
+      "ratio": 6.98,
+      "level": "AA",
+      "pass": true
+    },
+    {
+      "name": "primary text on mid accent",
+      "fg": "#1F5130",
+      "bg": "#9ACB8F",
+      "min": "AA",
+      "note": "links on mid mint",
+      "ratio": 4.97,
+      "level": "AA",
+      "pass": true
+    },
+    {
+      "name": "muted text on soft accent",
+      "fg": "#3E5546",
+      "bg": "#CDE8BF",
+      "min": "AA",
+      "note": "muted text on soft mint",
+      "ratio": 6.13,
+      "level": "AA",
+      "pass": true
+    },
+    {
+      "name": "focus ring on background (non-text)",
+      "fg": "#1F5130",
+      "bg": "#F5FAF1",
+      "min": "UI",
+      "note": "3px focus outline visibility",
+      "ratio": 8.7,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "focus ring on card (non-text)",
+      "fg": "#1F5130",
+      "bg": "#FFFFFF",
+      "min": "UI",
+      "note": "3px focus outline visibility",
+      "ratio": 9.22,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "name": "focus ring on soft accent (non-text)",
+      "fg": "#1F5130",
+      "bg": "#CDE8BF",
+      "min": "UI",
+      "note": "3px focus outline visibility",
+      "ratio": 6.98,
+      "level": "AA",
+      "pass": true
+    }
+  ],
+  "forbidden": [
+    {
+      "name": "white text on mid accent",
+      "fg": "#FFFFFF",
+      "bg": "#9ACB8F",
+      "ratio": 1.86,
+      "level": "FAIL",
+      "safeAsText": false
+    },
+    {
+      "name": "white text on soft accent",
+      "fg": "#FFFFFF",
+      "bg": "#CDE8BF",
+      "ratio": 1.32,
+      "level": "FAIL",
+      "safeAsText": false
+    },
+    {
+      "name": "mid accent text on background",
+      "fg": "#9ACB8F",
+      "bg": "#F5FAF1",
+      "ratio": 1.75,
+      "level": "FAIL",
+      "safeAsText": false
+    },
+    {
+      "name": "mid accent text on card",
+      "fg": "#9ACB8F",
+      "bg": "#FFFFFF",
+      "ratio": 1.86,
+      "level": "FAIL",
+      "safeAsText": false
+    }
+  ],
+  "derivedPairs": [
+    {
+      "fgName": "--secondary-foreground",
+      "bgName": "--secondary",
+      "fg": "#14261A",
+      "bg": "#DCEFD2",
+      "min": "AA",
+      "ratio": 13.1,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--accent-foreground",
+      "bgName": "--accent",
+      "fg": "#14261A",
+      "bg": "#CDE8BF",
+      "min": "AA",
+      "ratio": 12.02,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--destructive-foreground",
+      "bgName": "--destructive",
+      "fg": "#FFFFFF",
+      "bg": "#B3261E",
+      "min": "AA",
+      "ratio": 6.54,
+      "level": "AA",
+      "pass": true
+    },
+    {
+      "fgName": "--muted-foreground",
+      "bgName": "--muted",
+      "fg": "#3E5546",
+      "bg": "#E6F2DF",
+      "min": "AA",
+      "ratio": 6.99,
+      "level": "AA",
+      "pass": true
+    },
+    {
+      "fgName": "--muted-foreground",
+      "bgName": "--background",
+      "fg": "#3E5546",
+      "bg": "#F5FAF1",
+      "min": "AA",
+      "ratio": 7.65,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--card-foreground",
+      "bgName": "--card",
+      "fg": "#14261A",
+      "bg": "#FFFFFF",
+      "min": "AA",
+      "ratio": 15.89,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--popover-foreground",
+      "bgName": "--popover",
+      "fg": "#14261A",
+      "bg": "#FFFFFF",
+      "min": "AA",
+      "ratio": 15.89,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--ring",
+      "bgName": "--background",
+      "fg": "#1F5130",
+      "bg": "#F5FAF1",
+      "min": "UI",
+      "ratio": 8.7,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--ring",
+      "bgName": "--card",
+      "fg": "#1F5130",
+      "bg": "#FFFFFF",
+      "min": "UI",
+      "ratio": 9.22,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--primary-foreground",
+      "bgName": "--primary",
+      "fg": "#FFFFFF",
+      "bg": "#1F5130",
+      "min": "AA",
+      "ratio": 9.22,
+      "level": "AAA",
+      "pass": true
+    },
+    {
+      "fgName": "--secondary-foreground",
+      "bgName": "--background",
+      "fg": "#14261A",
+      "bg": "#F5FAF1",
+      "min": "AA",
+      "ratio": 15,
+      "level": "AAA",
+      "pass": true
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,487 @@
+{
+  "root": "C:\\dsh site builder",
+  "htmlSource": "http://127.0.0.1:3100 (HTTP 200)",
+  "results": [
+    {
+      "area": "A. Project setup",
+      "id": "A1",
+      "requirement": "package.json has Next.js, React, TypeScript, Tailwind, lucide-react",
+      "status": "PASS",
+      "evidence": "next@16.5.2 react@19.3.1 typescript@^5 tailwindcss@4.3.3 lucide-react@^1.93.0"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A1b",
+      "requirement": "npm scripts build/start/dev present",
+      "status": "PASS",
+      "evidence": "{\"dev\":\"next dev\",\"build\":\"next build\",\"start\":\"next start\",\"lint\":\"eslint\"}"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A2",
+      "requirement": "Next.js App Router (app/layout.tsx, app/page.tsx)",
+      "status": "PASS",
+      "evidence": "app/layout.tsx, app/page.tsx exist"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A2b",
+      "requirement": "app/globals.css exists",
+      "status": "PASS",
+      "evidence": "app/globals.css"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A3",
+      "requirement": "components.json present (shadcn init) with components alias to @/components/ui",
+      "status": "PASS",
+      "evidence": "aliases={\"components\":\"@/components\",\"utils\":\"@/lib/utils\",\"ui\":\"@/components/ui\",\"lib\":\"@/lib\",\"hooks\":\"@/hooks\"}"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-button",
+      "requirement": "components/ui/button.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/button.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-card",
+      "requirement": "components/ui/card.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/card.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-badge",
+      "requirement": "components/ui/badge.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/badge.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A5",
+      "requirement": "lib/utils.ts exports cn",
+      "status": "PASS",
+      "evidence": "lib/utils.ts"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A6",
+      "requirement": "lucide-react icons used in source",
+      "status": "PASS",
+      "evidence": "components/hero-section.tsx:1 [Phone, Snowflake]; components/site/call-button.tsx:2 [Phone]; components/site/contact-cta.tsx:1 [Clock, Mail, MapPin, Phone]; components/site/faq.tsx:4 [ChevronDown]; components/site/footer.tsx:1 [Clock, Mail, MapPin, Phone, Snowflake]; components/site/header.tsx:4 [Menu, Phone, Snowflake, X]; components/site/how-it-works.tsx:1 [CalendarCheck, House, Snowflake]; components/site/pricing.tsx:1 [Check]; components/site/services.tsx:8 [CarFront, Check, DoorOpen, Footprints, Snowflake, type LucideIcon,]; components/site/testimonials.tsx:1 [Star]; components/ui/pricing-section-1.tsx:1 [Check]"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A7",
+      "requirement": "tsconfig maps @/* to ./*",
+      "status": "PASS",
+      "evidence": "@/* -> ./*"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A8",
+      "requirement": "all @/ imports resolve to files",
+      "status": "PASS",
+      "evidence": "ui imports: 15 across 11 files"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A8b",
+      "requirement": "shadcn components/ui imported by app code",
+      "status": "PASS",
+      "evidence": ".handoff/demo.tsx:1 @/components/ui/edge-blur-marquee-hero; .handoff/edge-blur-marquee-hero.tsx:1034 @/components/ui/edge-blur-marquee-hero; app/page.tsx:5 @/components/ui/pricing-section-1; components/hero-section.tsx:3 @/components/ui/edge-blur-marquee-hero; components/site/call-button.tsx:4 @/components/ui/button; components/site/header.tsx:7 @/components/ui/button; components/site/how-it-works.tsx:8 @/components/ui/card; components/site/pricing.tsx:5 @/components/ui/badge …(+7)"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B1",
+      "requirement": "next/font/google legible sans (Atkinson Hyperlegible or Nunito Sans)",
+      "status": "PASS",
+      "evidence": "app/layout.tsx:2 Atkinson_Hyperlegible"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B2",
+      "requirement": "font loaded with weights 400+700, display swap, CSS variable",
+      "status": "PASS",
+      "evidence": "weight:[400,700] display:swap variable:--font-atkinson"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B3",
+      "requirement": "font variable wired onto html/body",
+      "status": "PASS",
+      "evidence": "<html lang=\"en\" className={`${atkinson.variable} h-full antialiased`}> <body className=\"flex min-h-full flex-col bg-background font-sans text-foreground\">"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B4",
+      "requirement": "Tailwind --font-sans wired in globals.css",
+      "status": "PASS",
+      "evidence": "globals.css:82"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C1",
+      "requirement": "WCAG contrast token checks (contrast.mjs)",
+      "status": "PASS",
+      "evidence": "evaluateContrast() — all required pairs and :root token values pass"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C2",
+      "requirement": "base body font-size >= 18px",
+      "status": "PASS",
+      "evidence": "globals.css:105 font-size 18px"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C3",
+      "requirement": "base body line-height >= 1.6",
+      "status": "PASS",
+      "evidence": "line-height 1.6"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C4",
+      "requirement": ":focus-visible has 3px solid outline in ring colour (#1F5130)",
+      "status": "PASS",
+      "evidence": "globals.css:108 :focus-visible { outline: 3px solid var(--ring); outline-offset 3px }"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C5",
+      "requirement": "prefers-reduced-motion handled globally in CSS",
+      "status": "PASS",
+      "evidence": "globals.css:161"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C6",
+      "requirement": "soft green gradient utilities defined in CSS",
+      "status": "PASS",
+      "evidence": "globals.css:207"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C7",
+      "requirement": "--ring set in :root",
+      "status": "PASS",
+      "evidence": "--ring: #1F5130"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C8",
+      "requirement": "large tap-target class hits in source (browser gate measures real px)",
+      "status": "INFO",
+      "evidence": "components/hero-section.tsx:76, components/hero-section.tsx:83, components/site/call-button.tsx:47, components/site/contact-cta.tsx:46, components/site/contact-cta.tsx:60, components/site/faq.tsx:54, components/site/footer.tsx:45, components/site/header.tsx:71, components/site/header.tsx:89, components/site/header.tsx:104 …(+7)"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C9",
+      "requirement": "shadcn button size variants",
+      "status": "INFO",
+      "evidence": "size classes include tall variants (measured in browser gate)"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D0",
+      "requirement": "GET / returns 200",
+      "status": "PASS",
+      "evidence": "http://127.0.0.1:3100/ -> HTTP 200, 153295 bytes"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D1",
+      "requirement": "<html lang=\"en\">",
+      "status": "PASS",
+      "evidence": "lang=\"en\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D2a",
+      "requirement": "<title> names Antony Helping Hand",
+      "status": "PASS",
+      "evidence": "title=\"Antony Helping Hand — Snow Shovelling & Snow Removal\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D2b",
+      "requirement": "meta description present",
+      "status": "PASS",
+      "evidence": "\"Friendly, reliable snow shovelling and snow removal for driveways, walkways and front steps. Hand-cleared, with a flat p\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D2c",
+      "requirement": "viewport meta present",
+      "status": "PASS",
+      "evidence": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"/>"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D3",
+      "requirement": "skip-to-content link is the first focusable element",
+      "status": "PASS",
+      "evidence": "first anchor: \"Skip to main content\" href=\"#main-content\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D4",
+      "requirement": "skip link targets <main id>",
+      "status": "PASS",
+      "evidence": "<main id=\"main-content\">"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D5a",
+      "requirement": "header contains logo text \"Antony Helping Hand\"",
+      "status": "PASS",
+      "evidence": "found in header text"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D5b",
+      "requirement": "header has a \"Call now\" button/link",
+      "status": "PASS",
+      "evidence": "found \"Call now\" in header"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D5c",
+      "requirement": "header has mobile menu toggle button with aria-expanded/aria-controls/label",
+      "status": "PASS",
+      "evidence": "<button type=\"button\" aria-expanded=\"false\" aria-controls=\"mobile-menu\" aria-label=\"Open menu\" class=\"order-2 inline-flex min-h-[56px] shrink-0 items-center jus"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D5d",
+      "requirement": "header sticky class present (position measured in browser)",
+      "status": "PASS",
+      "evidence": "sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D6",
+      "requirement": "sections in order: header → Hero → How it works → Services → Pricing → Testimonials → FAQ → Contact/CTA → Footer",
+      "status": "PASS",
+      "evidence": "DOM order: header > hero > how-it-works > services > pricing > testimonials > faq > contact > footer"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D7a",
+      "requirement": "exactly one <h1>",
+      "status": "PASS",
+      "evidence": "\"Snow cleared. Worry gone.\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D7b",
+      "requirement": "heading hierarchy has no skipped levels",
+      "status": "PASS",
+      "evidence": "18 headings: h1 h2 h3 h3 h3 h2 h3 h3 h3 h3 h2 h3 h3 h3 h2 h2 h2 h3"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D9a",
+      "requirement": "tap-to-call tel:+15555550123 link with visible number (555) 555-0123",
+      "status": "PASS",
+      "evidence": "5 tel link(s): tel:+15555550123 \"Call now: (555) 555-0123\"; tel:+15555550123 \"Call now (555) 555-0123\"; tel:+15555550123 \"Call us: (555) 555-0123\"; tel:+15555550123 \"Call now: (555) 555-0123\"; tel:+15555550123 \"(555) 555-0123\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D9b",
+      "requirement": "tel link present in header (always visible)",
+      "status": "PASS",
+      "evidence": "header contains href=\"tel:\""
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D10",
+      "requirement": "every <section> has aria-label or aria-labelledby",
+      "status": "PASS",
+      "evidence": "7 sections labelled"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D11",
+      "requirement": "every <nav> has an accessible name",
+      "status": "PASS",
+      "evidence": "3 nav(s): Main navigation, Mobile navigation, Footer navigation"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D12",
+      "requirement": "images have alt text",
+      "status": "INFO",
+      "evidence": "no <img> elements (icon-only SVG from lucide is aria-hidden)"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D13",
+      "requirement": "decorative SVG icons are aria-hidden",
+      "status": "PASS",
+      "evidence": "64 svg(s)"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D14",
+      "requirement": "<footer> landmark present",
+      "status": "PASS",
+      "evidence": "Antony Helping Hand Snow cleared. Worry gone. Friendly, hand-cleared snow shovelling for our neighbo"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D15",
+      "requirement": "FAQ accordion buttons expose aria-expanded + aria-controls",
+      "status": "PASS",
+      "evidence": "7 aria-expanded buttons in page"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D16",
+      "requirement": "no lorem ipsum / TODO placeholder copy",
+      "status": "PASS",
+      "evidence": "clean"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D17",
+      "requirement": "heading outline",
+      "status": "INFO",
+      "evidence": "h1 Snow cleared. Worry gone. | h2 How it works | h3 You book | h3 I shovel the day after snow | h3 You walk out to a clear path | h2 Services | h3 Driveway shovelling | h3 Walkway clearing | h3 Front steps & porch | h3 Snow removal & ice melt | h2 Clear prices. No surprises. | h3 Single Visit | h3 Seasonal Care | h3 Full Winter Peace of Mind | h2 What neighbours say | h2 Frequently asked questions | h2 Ready for a clear path? | h3 What happens next"
+    },
+    {
+      "area": "E. Built CSS (served)",
+      "id": "E0",
+      "requirement": "served CSS available",
+      "status": "INFO",
+      "evidence": "43342 chars from 1 stylesheet(s)"
+    },
+    {
+      "area": "E. Built CSS (served)",
+      "id": "E1",
+      "requirement": "built CSS ships :focus-visible 3px outline",
+      "status": "PASS",
+      "evidence": ":focus-visible{outline:3px solid var(--ring);outline-offset:3px}"
+    },
+    {
+      "area": "E. Built CSS (served)",
+      "id": "E2",
+      "requirement": "built CSS ships prefers-reduced-motion rules",
+      "status": "PASS",
+      "evidence": "found @media (prefers-reduced-motion: reduce)"
+    },
+    {
+      "area": "E. Built CSS (served)",
+      "id": "E3",
+      "requirement": "built CSS body font-size >= 18px",
+      "status": "PASS",
+      "evidence": "font-size:18px"
+    },
+    {
+      "area": "E. Built CSS (served)",
+      "id": "E4",
+      "requirement": "built CSS line-height >= 1.6 present",
+      "status": "PASS",
+      "evidence": "found"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F1",
+      "requirement": "hero-section.tsx wires EdgeBlurMarqueeHero with the user's settings, 3 rows of snow photos, children with primary + tap-to-call button, 100svh/min 640px",
+      "status": "PASS",
+      "evidence": "components/hero-section.tsx (4166 chars)"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F2",
+      "requirement": "rowImages use snow-1..snow-8 with row 3 repeating snow-1 and the user's exact alt texts",
+      "status": "PASS",
+      "evidence": "sequence 1,2,3,4,5,6,7,8,1"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F3",
+      "requirement": "hero buttons stack on mobile and sit side by side from sm/md",
+      "status": "PASS",
+      "evidence": "flex-col + sm/md:flex-row"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F4",
+      "requirement": "components/ui/edge-blur-marquee-hero.tsx is a client default export with WebGL canvas + 3px focus-visible ring",
+      "status": "PASS",
+      "evidence": "client=true default=true focus3px=true canvas=true"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F5",
+      "requirement": "marquee packs images into a canvas atlas for WebGL (same-origin images)",
+      "status": "PASS",
+      "evidence": "atlas/texImage2D/createImageBitmap present"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F6",
+      "requirement": "no placeholder image generator/usage (real photos only)",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F7",
+      "requirement": "public/images/snow-1..8.png exist with the user's photo sizes/dimensions",
+      "status": "PASS",
+      "evidence": "8/8 match (238689/214277/172021/243395/202232/159185/165850/164776 bytes; 500x280/281/333/333/247/333/333/327)"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G1",
+      "requirement": "components/ui/pricing-section-1.tsx exports named + default PricingSection1",
+      "status": "PASS",
+      "evidence": "named + default export found"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G2",
+      "requirement": "pricing copy, tiers, features, buttons and popular-card styling present in source",
+      "status": "PASS",
+      "evidence": "components/ui/pricing-section-1.tsx (5169 chars)"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G3",
+      "requirement": "no text-sm/text-xs in pricing source",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G4",
+      "requirement": "pricing grid single column on mobile, 3 columns at md+",
+      "status": "PASS",
+      "evidence": "grid-cols-1 + md:grid-cols-3"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G5",
+      "requirement": "app/page.tsx renders <PricingSection1 /> below <Services /> and before <Testimonials />",
+      "status": "PASS",
+      "evidence": "positions Services=1017 Pricing=1038 Testimonials=1066"
+    },
+    {
+      "area": "G. Pricing (turn 8)",
+      "id": "G6",
+      "requirement": "old components/site/pricing is no longer imported by app/page.tsx",
+      "status": "PASS",
+      "evidence": "not imported"
+    }
+  ],
+  "summary": {
+    "pass": 63,
+    "fail": 0,
+    "warn": 0
+  }
+}

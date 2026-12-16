@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>[BUSINESS NAME] — Hand Shoveling in [TOWN]</title>
+  <meta name="description" content="Hand-shoveled driveways, walkways and front steps in [TOWN], cleared the day after it snows. Friendly, local, no blowers. Get a free quote.">
+  <meta name="theme-color" content="#b9d9f2">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="[BUSINESS NAME] — Hand Shoveling in [TOWN]">
+  <meta property="og:description" content="Hand-shoveled driveways, walkways and front steps in [TOWN], cleared the day after it snows.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="[BUSINESS NAME]">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23dcecf9'/%3E%3Crect x='23' y='9' width='18' height='10' rx='4' fill='none' stroke='%23c9312a' stroke-width='6'/%3E%3Cpath d='M32 22v16' stroke='%23c9312a' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M20 38h24v8c0 7-5 12-12 15-7-3-12-8-12-15z' fill='%233d4b58'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .hero__hint { display: none; }
+      .hero__quote { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+      .form .btn--block { display: none; }
+      .form__noscript {
+        margin: 0 0 1rem; padding: .8rem 1rem; border-radius: 13px;
+        font-size: .92rem; font-weight: 600; line-height: 1.5;
+        background: #fbe9e7; color: #a6231d; border: 1px solid #f3c9c5;
+      }
+      .form__noscript a { text-decoration: underline; text-underline-offset: 3px; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!--
+    ============================================================
+    [BUSINESS NAME] — single-page site
+    ============================================================
+    Placeholders to replace (search & replace):
+      [BUSINESS NAME]  — business name
+      [TOWN]           — your town / city
+      (555) 555-0123   — phone number (also tel:+15555550123 and sms:+15555550123)
+      hello@example.com — email address
+      Pricing amounts  — $25 / $45 / $65 sample rates
+      Service area list — neighborhoods you cover
+    Video clip: drop your clip at assets/shovel.mp4 (or assets/shovel.webm).
+    See README.md for the full checklist.
+    ============================================================
+  -->
+
+  <!-- Inline icon sprite -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-shovel" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8.4" y="2.2" width="7.2" height="4.6" rx="1.6"/>
+        <path d="M12 6.8v6.4"/>
+      </g>
+      <path d="M7.6 13.2h8.8v3.6c0 2.6-2 4.5-4.4 5.4-2.4-.9-4.4-2.8-4.4-5.4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L20 6.5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.8 3.8h2.9l1.5 3.9-1.9 1.5a12.6 12.6 0 0 0 5.5 5.5l1.5-1.9 3.9 1.5v2.9a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.8 6a2 2 0 0 1 2-2.2z"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.2l8.5 6 8.5-6"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3M13 14h3M8 17h3"/></g></symbol>
+    <symbol id="i-drive" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-6 9 6v11"/><path d="M7 20v-7h10v7M7 16h10"/></g></symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6.5" cy="18" rx="3" ry="2" transform="rotate(-20 6.5 18)"/><ellipse cx="12" cy="12.5" rx="3" ry="2" transform="rotate(-20 12 12.5)"/><ellipse cx="17.5" cy="7" rx="3" ry="2" transform="rotate(-20 17.5 7)"/></g></symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-4.5h5V11h5V6.5h3"/><path d="M3 20v-2.2M8 15.5v-2.2M13 11V8.8M18 6.5V4.3"/></g></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2L3.8 16.8"/><path d="M12 6L9.8 3.8M12 6l2.2-2.2M12 18l-2.2 2.2M12 18l2.2 2.2M5.4 8.4L3 8.6l.2-2.4M18.6 15.6l2.4-.2-.2 2.4M18.6 8.4l2.4.2-.2-2.4M5.4 15.6L3 15.4l.2 2.4"/></g></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Ambient falling snow (drawn behind the page content) -->
+  <canvas id="snowfall" aria-hidden="true"></canvas>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="[BUSINESS NAME] — back to top">
+        <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-shovel"/></svg></span>
+        <span class="brand__name">[BUSINESS NAME]</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#area">Service area</a>
+      </nav>
+      <a class="btn btn--primary btn--sm nav__cta" href="#quote">Free quote</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <p class="hero__eyebrow"><span class="hero__eyebrow-dot" aria-hidden="true"></span> Hand shoveling only · [TOWN]</p>
+        <h1 class="hero__title" id="hero-title">Tap to <span class="swoosh">shovel</span>.</h1>
+        <p class="hero__sub">Friendly, hand-shoveled driveways, walkways and front steps — cleared <strong>the day after it snows</strong> in [TOWN].</p>
+
+        <!--
+          Tap target. The video sits behind the placeholder scene and covers it
+          once assets/shovel.mp4 (or .webm) exists and loads.
+        -->
+        <button class="stage" id="shovelStage" type="button" aria-label="Tap to shovel: play the shoveling clip and add a snowball">
+          <video id="shovelVideo" class="stage__video" playsinline muted preload="metadata" aria-hidden="true" tabindex="-1">
+            <source src="assets/shovel.webm" type="video/webm">
+            <source src="assets/shovel.mp4" type="video/mp4">
+          </video>
+
+          <!-- Built-in placeholder scene (plays when no video clip is present) -->
+          <svg class="stage__scene" viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#aed3f0"/>
+                <stop offset=".55" stop-color="#dceefa"/>
+                <stop offset="1" stop-color="#f6fbff"/>
+              </linearGradient>
+              <linearGradient id="snowGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset="1" stop-color="#d3e7f7"/>
+              </linearGradient>
+              <radialGradient id="ballGrad" cx=".35" cy=".3" r=".85">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset=".55" stop-color="#f3f9fe"/>
+                <stop offset="1" stop-color="#b9d5ec"/>
+              </radialGradient>
+              <linearGradient id="handleGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#e04a3d"/>
+                <stop offset="1" stop-color="#b32922"/>
+              </linearGradient>
+              <radialGradient id="glowGrad" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#fff3cf" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- sky -->
+            <rect width="480" height="360" fill="url(#skyGrad)"/>
+            <circle cx="356" cy="86" r="86" fill="url(#glowGrad)"/>
+            <circle cx="356" cy="86" r="24" fill="#fff8e6" opacity=".95"/>
+
+            <!-- far hills -->
+            <path d="M0 214 Q 70 170 150 196 T 320 190 T 480 184 V 360 H 0 Z" fill="#c6dff3"/>
+            <path d="M0 236 Q 110 204 230 228 T 480 218 V 360 H 0 Z" fill="#d8eaf8"/>
+
+            <!-- pines -->
+            <g transform="translate(40 142)">
+              <rect x="12" y="70" width="7" height="22" rx="2" fill="#7a6656"/>
+              <path d="M15.5 0 L34 38 H-3 Z" fill="#5d8ba6"/>
+              <path d="M15.5 0 L24 18 H7 Z" fill="#eef7fd"/>
+              <path d="M15.5 26 L40 70 H-9 Z" fill="#4f7d98"/>
+              <path d="M15.5 26 L28 50 H3 Z" fill="#e6f2fb"/>
+            </g>
+            <g transform="translate(84 168) scale(.72)">
+              <rect x="12" y="70" width="7" height="22" rx="2" fill="#7a6656"/>
+              <path d="M15.5 0 L34 38 H-3 Z" fill="#5d8ba6"/>
+              <path d="M15.5 0 L24 18 H7 Z" fill="#eef7fd"/>
+              <path d="M15.5 26 L40 70 H-9 Z" fill="#4f7d98"/>
+              <path d="M15.5 26 L28 50 H3 Z" fill="#e6f2fb"/>
+            </g>
+
+            <!-- cozy house -->
+            <g>
+              <rect x="248" y="140" width="16" height="34" fill="#c98f7a"/>
+              <rect x="244" y="134" width="24" height="8" rx="4" fill="#ffffff"/>
+              <circle cx="256" cy="122" r="7" fill="#ffffff" opacity=".55"/>
+              <circle cx="263" cy="108" r="9" fill="#ffffff" opacity=".4"/>
+              <circle cx="272" cy="90" r="11" fill="#ffffff" opacity=".28"/>
+              <rect x="150" y="178" width="122" height="74" rx="4" fill="#f6efe4"/>
+              <rect x="150" y="178" width="122" height="74" rx="4" fill="#dceaf6" opacity=".3"/>
+              <path d="M134 184 L211 128 L288 184 Z" fill="#ffffff"/>
+              <path d="M134 184 L211 128 L288 184 L282 184 L211 137 L140 184 Z" fill="#c9dff1"/>
+              <rect x="162" y="200" width="24" height="22" rx="2" fill="#ffd98a" stroke="#ffffff" stroke-width="2.5"/>
+              <path d="M174 200 V 222 M162 211 H 186" stroke="#ffffff" stroke-width="2"/>
+              <rect x="234" y="200" width="24" height="22" rx="2" fill="#ffd98a" stroke="#ffffff" stroke-width="2.5"/>
+              <path d="M246 200 V 222 M234 211 H 258" stroke="#ffffff" stroke-width="2"/>
+              <rect x="198" y="214" width="26" height="38" rx="3" fill="#c9312a"/>
+              <circle cx="219" cy="234" r="2.2" fill="#ffe9a8"/>
+              <rect x="196" y="249" width="30" height="5" rx="2" fill="#e9f2fa"/>
+            </g>
+
+            <!-- ground -->
+            <path d="M0 250 Q 120 238 240 250 T 480 244 V 360 H 0 Z" fill="url(#snowGrad)"/>
+
+            <!-- shoveled path from the door -->
+            <path d="M211 254 C 206 286 160 300 128 324 C 108 339 88 350 62 360" fill="none" stroke="#bcd8ef" stroke-width="38" stroke-linecap="round"/>
+            <path d="M211 254 C 206 286 160 300 128 324 C 108 339 88 350 62 360" fill="none" stroke="#d3e7f7" stroke-width="26" stroke-linecap="round"/>
+            <path d="M211 254 C 206 286 160 300 128 324 C 108 339 88 350 62 360" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" opacity=".9" transform="translate(-17 -6)"/>
+            <path d="M211 254 C 206 286 160 300 128 324 C 108 339 88 350 62 360" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" opacity=".9" transform="translate(17 6)"/>
+
+            <!-- snow pile -->
+            <path d="M286 360 Q 300 300 346 262 Q 386 228 424 246 Q 462 264 480 300 V 360 Z" fill="#ffffff"/>
+            <path d="M300 360 Q 318 312 352 284 Q 392 254 430 268 Q 410 276 388 296 Q 356 326 342 360 Z" fill="#d6e9f8" opacity=".85"/>
+            <g fill="#ffffff" opacity=".9">
+              <path d="M330 286 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/>
+              <path d="M404 262 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+              <path d="M452 318 l1.8 4.2 4.2 1.8 -4.2 1.8 -1.8 4.2 -1.8 -4.2 -4.2 -1.8 4.2 -1.8z"/>
+            </g>
+
+            <!-- flying snow (visible while the placeholder clip plays) -->
+            <g class="stage__flakes">
+              <circle class="flake" cx="392" cy="286" r="3.2" style="--dx:-58px; --dy:-34px; --d:0ms"/>
+              <circle class="flake" cx="398" cy="290" r="2.4" style="--dx:-26px; --dy:-58px; --d:60ms"/>
+              <circle class="flake" cx="404" cy="286" r="3.6" style="--dx:22px; --dy:-50px; --d:120ms"/>
+              <circle class="flake" cx="396" cy="292" r="2.2" style="--dx:-78px; --dy:-8px; --d:90ms"/>
+              <circle class="flake" cx="402" cy="292" r="2.8" style="--dx:44px; --dy:-30px; --d:150ms"/>
+              <circle class="flake" cx="390" cy="288" r="2" style="--dx:-44px; --dy:-66px; --d:30ms"/>
+            </g>
+
+            <!-- red-handled shovel -->
+            <g transform="rotate(12 398 298)">
+              <g class="shovel">
+                <path d="M398 190 V 266" stroke="url(#handleGrad)" stroke-width="7" stroke-linecap="round"/>
+                <rect x="381" y="168" width="34" height="20" rx="6" fill="none" stroke="#c9312a" stroke-width="7"/>
+                <path d="M383 264 H 413 L 410 292 Q 406 306 398 309 Q 390 306 386 292 Z" fill="#3d4b58"/>
+                <path d="M388 270 H 398 L 397 300 Q 392 297 389 289 Z" fill="#5c7084" opacity=".75"/>
+              </g>
+            </g>
+
+            <!-- snowball: the clip freezes here -->
+            <g class="snowball">
+              <ellipse cx="304" cy="344" rx="30" ry="7" fill="#7aa5c9" opacity=".35"/>
+              <circle cx="302" cy="320" r="24" fill="url(#ballGrad)"/>
+              <circle cx="293" cy="312" r="3.4" fill="#c5dcef" opacity=".7"/>
+              <circle cx="309" cy="326" r="2.6" fill="#c5dcef" opacity=".6"/>
+              <circle cx="300" cy="331" r="2" fill="#c5dcef" opacity=".5"/>
+              <path d="M282 306 Q 288 297 300 296" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+            </g>
+          </svg>
+
+          <span class="stage__count" id="snowballCount" aria-hidden="true">
+            <span class="snowball-dot"></span>
+            <span id="snowballCountText">0 snowballs</span>
+          </span>
+          <span class="stage__badge" id="stageBadge" aria-hidden="true">Video placeholder</span>
+          <span class="stage__hint" id="stageHint" aria-hidden="true"><span class="stage__hint-dot"></span><span id="stageHintText">Tap to shovel</span></span>
+        </button>
+
+        <div class="hero__cta">
+          <p class="hero__hint" id="tapHint">Tap 3 times to unlock a free quote.</p>
+          <a class="btn btn--primary btn--lg hero__quote" id="heroQuote" href="#quote">Get a free quote <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <p class="sr-only" id="tapStatus" aria-live="polite"></p>
+      </div>
+
+      <!-- Row of snowballs along the bottom -->
+      <div class="snowball-row" id="snowballRow" aria-hidden="true"></div>
+
+      <!-- Decorative snow hills -->
+      <svg class="hero__hills" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 96 C 160 40 320 40 480 78 C 640 116 800 20 980 44 C 1160 68 1300 120 1440 80 V 160 H 0 Z" fill="#e9f3fb"/>
+        <path d="M0 128 C 200 92 380 110 560 122 C 760 136 900 96 1100 108 C 1260 118 1360 138 1440 124 V 160 H 0 Z" fill="#ffffff"/>
+      </svg>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Three easy steps to a clear path</h2>
+          <p class="lead">No apps, no contracts, no snowblowers. Just a neighbor with a red-handled shovel and a promise to show up.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step card">
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">1</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
+            </div>
+            <h3>You book</h3>
+            <p>Send a quick quote request or call. Tell me what needs shoveling and I'll confirm a flat price before the snow even starts.</p>
+          </li>
+          <li class="step card">
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">2</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-shovel"/></svg></span>
+            </div>
+            <h3>I shovel the day after snow</h3>
+            <p>Once the storm passes, I'm out there early — by hand, no blowers, no shortcuts — clearing your driveway, walkway and steps.</p>
+          </li>
+          <li class="step card">
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">3</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-walk"/></svg></span>
+            </div>
+            <h3>You walk out to a clear path</h3>
+            <p>Step out to a clean path from your door to the street. If anything isn't right, tell me and I'll come back and fix it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Cleared by hand, right down to the pavement</h2>
+          <p class="lead">Quieter than a blower, gentler on your lawn edges and walkway — and cleared with a clean edge, every time.</p>
+        </header>
+
+        <ul class="services-grid">
+          <li class="service card">
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-drive"/></svg></span>
+            <h3>Driveway</h3>
+            <p>Cleared edge to edge — room for the car, the truck, and the mail carrier. Snow piled neatly out of the way, not behind your tires.</p>
+          </li>
+          <li class="service card">
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-walk"/></svg></span>
+            <h3>Walkway</h3>
+            <p>From your front door to the driveway or sidewalk, shoveled down to the pavement with a tidy edge along both sides.</p>
+          </li>
+          <li class="service card">
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-steps"/></svg></span>
+            <h3>Front steps</h3>
+            <p>Steps, landings and the path to the door, cleared and treated with ice melt so nobody slips on the way in.</p>
+          </li>
+        </ul>
+
+        <p class="services__note"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg> Need something else? Ask — I'm happy to shovel a path to the mailbox, shed, or oil tank.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section--tint" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Simple flat rates, per visit</h2>
+          <p class="lead">Pick what you need — or mix and match. Every price is confirmed before I start, so there's never a surprise bill.</p>
+        </header>
+
+        <div class="plans">
+          <article class="plan card" aria-labelledby="plan-walkway">
+            <h3 class="plan__name" id="plan-walkway">Walkway</h3>
+            <p class="plan__desc">For a clear path from the door to the drive.</p>
+            <p class="plan__price"><span class="plan__amount">$25</span><span class="plan__per">/ visit</span></p>
+            <ul class="plan__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Front walkway, edge to edge</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Snow piled neatly out of the way</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cleared the day after snow</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="#quote" data-preset="walkway">Request a walkway quote</a>
+          </article>
+
+          <article class="plan plan--featured card" aria-labelledby="plan-all">
+            <span class="plan__badge">Best value</span>
+            <h3 class="plan__name" id="plan-all">The Whole Path</h3>
+            <p class="plan__desc">Driveway, walkway and front steps — everything, done in one visit.</p>
+            <p class="plan__price"><span class="plan__amount">$65</span><span class="plan__per">/ visit</span></p>
+            <ul class="plan__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Driveway, walkway and front steps</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Ice melt on steps and landings</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Priority morning visit</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> A friendly wave, included</li>
+            </ul>
+            <a class="btn btn--light plan__cta" href="#quote" data-preset="all">Request the whole path quote</a>
+          </article>
+
+          <article class="plan card" aria-labelledby="plan-driveway">
+            <h3 class="plan__name" id="plan-driveway">Driveway</h3>
+            <p class="plan__desc">For a clean lane from the street to the garage.</p>
+            <p class="plan__price"><span class="plan__amount">$45</span><span class="plan__per">/ visit</span></p>
+            <ul class="plan__features">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Single or double driveway</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Snowbanks trimmed at the street</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cleared the day after snow</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="#quote" data-preset="driveway">Request a driveway quote</a>
+          </article>
+        </div>
+
+        <p class="pricing__note">Sample rates for layout — swap in your own prices. Heavy storm? I'll check with you first before anything changes.</p>
+      </div>
+    </section>
+
+    <!-- ============ SERVICE AREA ============ -->
+    <section class="section" id="area" aria-labelledby="area-title">
+      <div class="container area__grid">
+        <div class="area__copy">
+          <p class="eyebrow">Service area</p>
+          <h2 id="area-title">Proudly shoveling [TOWN] and nearby</h2>
+          <p class="lead">I'm based in [TOWN] and keep my route small, so I can get to you the day after snow. If you're nearby, you're probably in my area.</p>
+          <ul class="area__list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Downtown [TOWN]</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> North [TOWN]</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> South [TOWN]</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> East [TOWN]</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> West [TOWN]</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Nearby rural routes</li>
+          </ul>
+          <p class="area__note">Not sure if you're in my area? Ask anyway — I'll tell you straight. If I can't reach you, I'll try to point you to someone who can.</p>
+        </div>
+
+        <div class="area__map card" aria-hidden="true">
+          <svg viewBox="0 0 420 320" role="presentation" focusable="false">
+            <rect width="420" height="320" fill="#e3f0fb"/>
+            <g fill="#f4fafe" opacity=".95">
+              <rect x="24" y="30" width="92" height="66" rx="12"/>
+              <rect x="146" y="24" width="104" height="72" rx="12"/>
+              <rect x="282" y="38" width="106" height="58" rx="12"/>
+              <rect x="30" y="132" width="86" height="74" rx="12"/>
+              <rect x="148" y="130" width="100" height="80" rx="12"/>
+              <rect x="280" y="128" width="108" height="72" rx="12"/>
+              <rect x="36" y="238" width="90" height="60" rx="12"/>
+              <rect x="158" y="242" width="94" height="56" rx="12"/>
+              <rect x="286" y="232" width="104" height="64" rx="12"/>
+            </g>
+            <g stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none">
+              <path d="M0 112 H 420"/><path d="M0 222 H 420"/><path d="M128 0 V 320"/><path d="M262 0 V 320"/>
+            </g>
+            <g stroke="#c7dff3" stroke-width="2" stroke-dasharray="6 8" fill="none">
+              <path d="M0 112 H 420"/><path d="M0 222 H 420"/><path d="M128 0 V 320"/><path d="M262 0 V 320"/>
+            </g>
+            <g fill="#bcd9f0">
+              <rect x="46" y="50" width="18" height="14" rx="3"/><rect x="76" y="66" width="20" height="14" rx="3"/>
+              <rect x="170" y="48" width="20" height="14" rx="3"/><rect x="208" y="64" width="18" height="14" rx="3"/>
+              <rect x="306" y="56" width="20" height="14" rx="3"/><rect x="344" y="62" width="18" height="14" rx="3"/>
+              <rect x="56" y="160" width="18" height="14" rx="3"/><rect x="84" y="180" width="18" height="14" rx="3"/>
+              <rect x="176" y="156" width="18" height="14" rx="3"/><rect x="204" y="180" width="18" height="14" rx="3"/>
+              <rect x="308" y="154" width="18" height="14" rx="3"/><rect x="342" y="174" width="18" height="14" rx="3"/>
+              <rect x="58" y="262" width="18" height="14" rx="3"/><rect x="88" y="272" width="18" height="14" rx="3"/>
+              <rect x="182" y="264" width="18" height="14" rx="3"/><rect x="216" y="272" width="18" height="14" rx="3"/>
+              <rect x="310" y="256" width="18" height="14" rx="3"/><rect x="344" y="268" width="18" height="14" rx="3"/>
+            </g>
+            <circle cx="196" cy="168" r="96" fill="#c9312a" fill-opacity=".06" stroke="#c9312a" stroke-width="2" stroke-dasharray="6 8"/>
+            <g transform="translate(196 168)">
+              <circle r="26" fill="#c9312a" fill-opacity=".15"/>
+              <path d="M0 -30 C -15 -30 -24 -18 -24 -5 C -24 12 0 34 0 34 C 0 34 24 12 24 -5 C 24 -18 15 -30 0 -30 Z" fill="#c9312a"/>
+              <circle cy="-6" r="9" fill="#ffffff"/>
+            </g>
+            <text x="330" y="300" font-size="12" font-weight="700" fill="#55677a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">~15 min route</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE REQUEST ============ -->
+    <section class="section section--tint" id="quote" aria-labelledby="quote-title">
+      <div class="container quote__grid">
+        <div class="quote__intro">
+          <p class="eyebrow">Free quote</p>
+          <h2 id="quote-title">Let's get your path cleared.</h2>
+          <p class="lead">Tell me a little about your place and I'll get back to you within a day with a flat price. No obligation and no sales pitch — I'm just one person with a shovel.</p>
+          <ul class="quote__points">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Flat price confirmed before I start</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> A reply within one day</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> No contracts — pay after the job</li>
+          </ul>
+          <div class="quote__direct">
+            <p class="quote__direct-title">Prefer to talk?</p>
+            <a class="quote__link" href="tel:+15555550123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> (555) 555-0123</a>
+            <a class="quote__link" href="mailto:hello@example.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> hello@example.com</a>
+          </div>
+        </div>
+
+        <div class="quote__card card">
+          <noscript>
+            <p class="form__noscript">This form needs JavaScript to send. Please call or text <a href="tel:+15555550123">(555) 555-0123</a> or email <a href="mailto:hello@example.com">hello@example.com</a> instead.</p>
+          </noscript>
+          <form id="quoteForm" class="form" action="#" method="post" novalidate data-endpoint="">
+            <div class="hp" aria-hidden="true">
+              <label for="q-company">Leave this field empty</label>
+              <input id="q-company" name="company" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="q-name">Your name</label>
+                <input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-err">
+                <p class="field__error" id="q-name-err" hidden></p>
+              </div>
+              <div class="field">
+                <label for="q-phone">Phone number</label>
+                <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="q-phone-err">
+                <p class="field__error" id="q-phone-err" hidden></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-address">Address</label>
+              <input id="q-address" name="address" type="text" autocomplete="street-address" required aria-describedby="q-address-err">
+              <p class="field__error" id="q-address-err" hidden></p>
+            </div>
+
+            <fieldset class="field checks" id="q-needs" aria-describedby="q-needs-err">
+              <legend>What needs shoveling?</legend>
+              <div class="checks__grid">
+                <label class="check">
+                  <input type="checkbox" name="needs" value="Driveway" required>
+                  <span class="check__face"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Driveway</span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" name="needs" value="Walkway">
+                  <span class="check__face"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Walkway</span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" name="needs" value="Front steps">
+                  <span class="check__face"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Front steps</span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" name="needs" value="Not sure yet">
+                  <span class="check__face"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Not sure yet</span>
+                </label>
+              </div>
+              <p class="field__error" id="q-needs-err" hidden></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="q-notes">Anything I should know? <span class="optional">(optional)</span></label>
+              <textarea id="q-notes" name="notes" rows="3" placeholder="Corner lot, steep steps, a dog in the yard, best time to come by..."></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">Send my quote request <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <p class="form__privacy">I only use these details to get back to you about shoveling. No spam, ever.</p>
+            <p class="form__status" id="formStatus" role="alert" hidden></p>
+          </form>
+
+          <div class="form-success" id="quoteSuccess" hidden role="status" aria-live="polite">
+            <div class="form-success__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></div>
+            <h3 id="successTitle" tabindex="-1">Thanks!</h3>
+            <p id="successText"></p>
+            <div class="form-success__actions">
+              <a class="btn btn--primary" id="sendEmail" href="mailto:hello@example.com">Send by email <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+              <button class="btn btn--ghost" type="button" id="copyDetails">Copy details</button>
+              <a class="btn btn--ghost" id="textInstead" href="sms:+15555550123">Text me instead</a>
+            </div>
+            <button class="link-btn" type="button" id="editRequest">← Edit my request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="[BUSINESS NAME] — back to top">
+          <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-shovel"/></svg></span>
+          <span class="brand__name">[BUSINESS NAME]</span>
+        </a>
+        <p>Hand-shoveled driveways, walkways and front steps in [TOWN] — done the day after it snows.</p>
+        <p class="footer__tag">No blowers. No shortcuts. Just a clear path and a friendly wave.</p>
+      </div>
+
+      <div>
+        <h2 class="footer__h">Contact</h2>
+        <ul class="footer__list">
+          <li><a href="tel:+15555550123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> (555) 555-0123</a></li>
+          <li><a href="mailto:hello@example.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> hello@example.com</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Calls &amp; texts 7am–7pm</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shovel"/></svg> Out early the day after snow</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__h">Explore</h2>
+        <ul class="footer__list footer__list--plain">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#quote">Get a free quote</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__h">Service area</h2>
+        <p>[TOWN] and nearby neighborhoods within about 15 minutes.</p>
+        <p>Out of town? Ask anyway — I'll tell you honestly if I can make it.</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> [BUSINESS NAME]. All rights reserved.</p>
+      <p>Made with cold hands and warm cocoa in [TOWN].</p>
+      <a href="#top" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

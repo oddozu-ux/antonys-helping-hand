@@ -1,0 +1,1312 @@
+{
+  "baseUrl": "http://127.0.0.1:3100",
+  "startedAt": "2026-12-16T16:33:20.674Z",
+  "browser": {
+    "executable": "C:/Users/User/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe",
+    "version": "156.0.8078.4"
+  },
+  "viewports": {
+    "desktop": {
+      "audit": {
+        "viewport": {
+          "w": 1280,
+          "h": 900
+        },
+        "scrollWidth": 1280,
+        "overflowX": false,
+        "lang": "en",
+        "title": "Antony Helping Hand — Snow Shovelling & Snow Removal",
+        "body": {
+          "fontSize": 18,
+          "lineHeight": 28.8,
+          "lineHeightRatio": 1.6,
+          "fontFamily": "\"Atkinson Hyperlegible\", \"Atkinson Hyperlegible Fallback\", \"Segoe UI\", Roboto, \""
+        },
+        "textCount": 161,
+        "minTextFontSize": 16,
+        "contrastIssues": [],
+        "contrastIssueCount": 0,
+        "gradientTextCount": 23,
+        "smallText": [],
+        "headings": [
+          {
+            "tag": "H1",
+            "text": "Snow cleared. Worry gone.",
+            "fs": 72,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "How it works",
+            "fs": 44,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "You book",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "I shovel the day after snow",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "You walk out to a clear path",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "Services",
+            "fs": 44,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Driveway shovelling",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Walkway clearing",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Front steps & porch",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Snow removal & ice melt",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "Clear prices. No surprises.",
+            "fs": 48,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Single Visit",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Seasonal Care",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "Full Winter Peace of Mind",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "What neighbours say",
+            "fs": 44,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "Frequently asked questions",
+            "fs": 44,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H2",
+            "text": "Ready for a clear path?",
+            "fs": 44,
+            "fw": "700",
+            "visible": true
+          },
+          {
+            "tag": "H3",
+            "text": "What happens next",
+            "fs": 24,
+            "fw": "700",
+            "visible": true
+          }
+        ],
+        "controls": [
+          {
+            "tag": "A",
+            "text": "Skip to main content",
+            "href": "#main-content",
+            "inHeader": false,
+            "isButton": false,
+            "w": 226,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "skip-link"
+          },
+          {
+            "tag": "A",
+            "text": "Antony Helping Hand",
+            "href": "#top",
+            "inHeader": true,
+            "isButton": false,
+            "w": 373,
+            "h": 52,
+            "fs": 20,
+            "fw": "700",
+            "ariaLabel": "Antony Helping Hand — home",
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "order-1 flex min-h-[52px] min-w-0 flex-1 items-center gap-2 text-lg leading-tight font-bol"
+          },
+          {
+            "tag": "A",
+            "text": "Call now: (555) 555-0123",
+            "href": "tel:+15555550123",
+            "inHeader": true,
+            "isButton": true,
+            "w": 300,
+            "h": 56,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "group/button inline-flex shrink-0 items-center justify-center border border-transparent bg"
+          },
+          {
+            "tag": "A",
+            "text": "How it works",
+            "href": "#how-it-works",
+            "inHeader": true,
+            "isButton": false,
+            "w": 125,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "Services",
+            "href": "#services",
+            "inHeader": true,
+            "isButton": false,
+            "w": 89,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "Pricing",
+            "href": "#pricing",
+            "inHeader": true,
+            "isButton": false,
+            "w": 76,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "Reviews",
+            "href": "#testimonials",
+            "inHeader": true,
+            "isButton": false,
+            "w": 86,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "FAQ",
+            "href": "#faq",
+            "inHeader": true,
+            "isButton": false,
+            "w": 51,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "Contact",
+            "href": "#contact",
+            "inHeader": true,
+            "isButton": false,
+            "w": 81,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center px-2 text-lg font-bold text-foreground no-underline "
+          },
+          {
+            "tag": "A",
+            "text": "Get a free quote",
+            "href": "#contact",
+            "inHeader": false,
+            "isButton": true,
+            "w": 235,
+            "h": 56,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-full bg-[#1F5130"
+          },
+          {
+            "tag": "A",
+            "text": "Call us: (555) 555-0123",
+            "href": "tel:+15555550123",
+            "inHeader": false,
+            "isButton": true,
+            "w": 302,
+            "h": 56,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[56px] w-full items-center justify-center gap-2 rounded-full border-2 bo"
+          },
+          {
+            "tag": "A",
+            "text": "Book this plan",
+            "href": "#contact",
+            "inHeader": false,
+            "isButton": true,
+            "w": 277,
+            "h": 56,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "group/button inline-flex shrink-0 items-center justify-center rounded-full bg-clip-padding"
+          },
+          {
+            "tag": "A",
+            "text": "Book this plan",
+            "href": "#contact",
+            "inHeader": false,
+            "isButton": true,
+            "w": 273,
+            "h": 56,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "group/button inline-flex shrink-0 items-center justify-center rounded-full border border-t"
+          },
+          {
+            "tag": "A",
+            "text": "Book this plan",
+            "href": "#contact",
+            "inHeader": false,
+            "isButton": true,
+            "w": 277,
+            "h": 56,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "group/button inline-flex shrink-0 items-center justify-center rounded-full bg-clip-padding"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "How do I book a snow clearing?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-book",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "When will you come after it snows?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-when",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "How much does it cost?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-cost",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "Do you use a snowblower?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-blower",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "What if I'm not happy with the job?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-unhappy",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "BUTTON",
+            "text": "Which areas do you cover?",
+            "href": null,
+            "inHeader": false,
+            "isButton": true,
+            "w": 820,
+            "h": 62,
+            "fs": 20,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": "false",
+            "ariaControls": "faq-panel-faq-area",
+            "cls": "flex min-h-[60px] w-full items-center justify-between gap-4 rounded-xl border border-borde"
+          },
+          {
+            "tag": "A",
+            "text": "Call now: (555) 555-0123",
+            "href": "tel:+15555550123",
+            "inHeader": false,
+            "isButton": true,
+            "w": 392,
+            "h": 64,
+            "fs": 24,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[64px] items-center justify-center gap-3 rounded-full bg-primary px-6 py"
+          },
+          {
+            "tag": "A",
+            "text": "Email us",
+            "href": "mailto:hello@example.com",
+            "inHeader": false,
+            "isButton": true,
+            "w": 173,
+            "h": 64,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[56px] items-center justify-center gap-2 rounded-full border-2 border-pr"
+          },
+          {
+            "tag": "A",
+            "text": "(555) 555-0123",
+            "href": "tel:+15555550123",
+            "inHeader": false,
+            "isButton": true,
+            "w": 207,
+            "h": 52,
+            "fs": 18,
+            "fw": "700",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-full border-2 border-"
+          },
+          {
+            "tag": "A",
+            "text": "hello@example.com",
+            "href": "mailto:hello@example.com",
+            "inHeader": false,
+            "isButton": false,
+            "w": 198,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] items-center gap-2.5 text-lg font-semibold text-primary underline"
+          },
+          {
+            "tag": "A",
+            "text": "How it works",
+            "href": "#how-it-works",
+            "inHeader": false,
+            "isButton": false,
+            "w": 109,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          },
+          {
+            "tag": "A",
+            "text": "Services",
+            "href": "#services",
+            "inHeader": false,
+            "isButton": false,
+            "w": 73,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          },
+          {
+            "tag": "A",
+            "text": "Pricing",
+            "href": "#pricing",
+            "inHeader": false,
+            "isButton": false,
+            "w": 60,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          },
+          {
+            "tag": "A",
+            "text": "Reviews",
+            "href": "#testimonials",
+            "inHeader": false,
+            "isButton": false,
+            "w": 70,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          },
+          {
+            "tag": "A",
+            "text": "FAQ",
+            "href": "#faq",
+            "inHeader": false,
+            "isButton": false,
+            "w": 44,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          },
+          {
+            "tag": "A",
+            "text": "Contact",
+            "href": "#contact",
+            "inHeader": false,
+            "isButton": false,
+            "w": 65,
+            "h": 44,
+            "fs": 18,
+            "fw": "600",
+            "ariaLabel": null,
+            "ariaExpanded": null,
+            "ariaControls": null,
+            "cls": "inline-flex min-h-[44px] min-w-[44px] items-center text-lg font-semibold text-primary unde"
+          }
+        ],
+        "buttonFailures": [],
+        "linkSmall": [],
+        "smallTapTargets": [],
+        "telLinks": [
+          {
+            "href": "tel:+15555550123",
+            "text": "Call now: (555) 555-0123",
+            "visible": true,
+            "h": 56,
+            "w": 300,
+            "fs": 18,
+            "inHeader": true,
+            "ariaLabel": null,
+            "top": 12
+          },
+          {
+            "href": "tel:+15555550123",
+            "text": "Call now (555) 555-0123",
+            "visible": false,
+            "h": 0,
+            "w": 0,
+            "fs": 18,
+            "inHeader": true,
+            "ariaLabel": null,
+            "top": 0
+          },
+          {
+            "href": "tel:+15555550123",
+            "text": "Call us: (555) 555-0123",
+            "visible": true,
+            "h": 56,
+            "w": 302,
+            "fs": 18,
+            "inHeader": false,
+            "ariaLabel": null,
+            "top": 644
+          },
+          {
+            "href": "tel:+15555550123",
+            "text": "Call now: (555) 555-0123",
+            "visible": true,
+            "h": 64,
+            "w": 392,
+            "fs": 24,
+            "inHeader": false,
+            "ariaLabel": null,
+            "top": 5833
+          },
+          {
+            "href": "tel:+15555550123",
+            "text": "(555) 555-0123",
+            "visible": true,
+            "h": 52,
+            "w": 207,
+            "fs": 18,
+            "inHeader": false,
+            "ariaLabel": null,
+            "top": 6967
+          }
+        ],
+        "header": {
+          "position": "sticky",
+          "top": 0,
+          "height": 81,
+          "sticky": true,
+          "zIndex": "50",
+          "role": null,
+          "bg": "oklab(0.978858 -0.00841719 0.00983077 / 0.95)"
+        },
+        "landmarks": {
+          "header": true,
+          "main": true,
+          "footer": true,
+          "navs": [
+            {
+              "label": "Main navigation",
+              "labelledby": null,
+              "hidden": false
+            },
+            {
+              "label": "Mobile navigation",
+              "labelledby": null,
+              "hidden": true
+            },
+            {
+              "label": "Footer navigation",
+              "labelledby": null,
+              "hidden": false
+            }
+          ]
+        },
+        "mainId": "main-content",
+        "skipLinks": [
+          {
+            "text": "Skip to main content",
+            "href": "#main-content",
+            "top": -92,
+            "left": 12,
+            "h": 52,
+            "w": 226,
+            "position": "fixed",
+            "transform": "matrix(1, 0, 0, 1, 0, -104)",
+            "clip": "auto",
+            "visibleInViewport": false
+          }
+        ],
+        "ariaHiddenFocusables": [],
+        "sections": [
+          {
+            "id": "hero",
+            "label": null,
+            "labelledby": "hero-heading",
+            "h": 900
+          },
+          {
+            "id": "how-it-works",
+            "label": null,
+            "labelledby": "how-it-works-heading",
+            "h": 697
+          },
+          {
+            "id": "services",
+            "label": null,
+            "labelledby": "services-heading",
+            "h": 1258
+          },
+          {
+            "id": "pricing",
+            "label": null,
+            "labelledby": "pricing-heading",
+            "h": 936
+          },
+          {
+            "id": "testimonials",
+            "label": null,
+            "labelledby": "testimonials-heading",
+            "h": 848
+          },
+          {
+            "id": "faq",
+            "label": null,
+            "labelledby": "faq-heading",
+            "h": 814
+          },
+          {
+            "id": "contact",
+            "label": null,
+            "labelledby": "contact-heading",
+            "h": 1234
+          }
+        ],
+        "faq": [
+          {
+            "text": "How do I book a snow clearing?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-book",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          },
+          {
+            "text": "When will you come after it snows?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-when",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          },
+          {
+            "text": "How much does it cost?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-cost",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          },
+          {
+            "text": "Do you use a snowblower?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-blower",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          },
+          {
+            "text": "What if I'm not happy with the job?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-unhappy",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          },
+          {
+            "text": "Which areas do you cover?",
+            "expanded": "false",
+            "controls": "faq-panel-faq-area",
+            "controlsExists": true,
+            "tag": "BUTTON"
+          }
+        ],
+        "details": 0,
+        "svgs": {
+          "total": 64,
+          "notHidden": 0
+        },
+        "menuButtons": [
+          {
+            "text": "Menu",
+            "ariaLabel": "Open menu",
+            "ariaExpanded": "false",
+            "ariaControls": "mobile-menu",
+            "h": 0,
+            "w": 0,
+            "fs": 18
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": [],
+      "badResponses": [],
+      "sections": [
+        {
+          "name": "00-header",
+          "top": 0,
+          "height": 101
+        },
+        {
+          "name": "01-hero",
+          "top": 81,
+          "height": 900
+        },
+        {
+          "name": "02-how-it-works",
+          "top": 981,
+          "height": 697
+        },
+        {
+          "name": "03-services",
+          "top": 1678,
+          "height": 1258
+        },
+        {
+          "name": "04-pricing",
+          "top": 2936,
+          "height": 936
+        },
+        {
+          "name": "05-testimonials",
+          "top": 3872,
+          "height": 848
+        },
+        {
+          "name": "06-faq",
+          "top": 4720,
+          "height": 814
+        },
+        {
+          "name": "07-contact",
+          "top": 5534,
+          "height": 1234
+        },
+        {
+          "name": "99-footer",
+          "top": 6767,
+          "height": 540
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "H0",
+      "area": "assets",
+      "requirement": "public/images/snow-1..8.png are the user's photos (exact byte sizes + PNG 500px widths/heights 280/281/333/333/247/333/333/327)",
+      "status": "PASS",
+      "evidence": "snow-1.png 238689B 500x280; snow-2.png 214277B 500x281; snow-3.png 172021B 500x333; snow-4.png 243395B 500x333; snow-5.png 202232B 500x247; snow-6.png 159185B 500x333; snow-7.png 165850B 500x333; snow-8.png 164776B 500x327"
+    },
+    {
+      "id": "B0",
+      "area": "desktop",
+      "requirement": "GET / returns 200",
+      "status": "PASS",
+      "evidence": "HTTP 200 http://127.0.0.1:3100/"
+    },
+    {
+      "id": "V1",
+      "area": "desktop",
+      "requirement": "no horizontal overflow",
+      "status": "PASS",
+      "evidence": "scrollWidth 1280 <= viewport 1280"
+    },
+    {
+      "id": "V2",
+      "area": "desktop",
+      "requirement": "body font-size >= 18px and line-height >= 1.6",
+      "status": "PASS",
+      "evidence": "18px / 28.8px = 1.6 (font: \"Atkinson Hyperlegible\", \"Atkinson Hyperlegible Fallback\", \"Segoe UI\", Roboto, \")"
+    },
+    {
+      "id": "V3",
+      "area": "desktop",
+      "requirement": "computed text contrast WCAG AA for all text nodes",
+      "status": "PASS",
+      "evidence": "161 text elements, 23 over gradients (approximated by solid layer beneath)"
+    },
+    {
+      "id": "V4",
+      "area": "desktop",
+      "requirement": "no text below 16px",
+      "status": "PASS",
+      "evidence": "min text font-size 16px"
+    },
+    {
+      "id": "V5a",
+      "area": "desktop",
+      "requirement": "single h1, large and bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 72px/700"
+    },
+    {
+      "id": "V5b",
+      "area": "desktop",
+      "requirement": "section h2 headings large and bold",
+      "status": "PASS",
+      "evidence": "6 h2s, min 44px, weights 700"
+    },
+    {
+      "id": "V6",
+      "area": "desktop",
+      "requirement": "all buttons/CTA links >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "15 controls, min height 52px, min font 18px"
+    },
+    {
+      "id": "V6b",
+      "area": "desktop",
+      "requirement": "all links >= 18px text",
+      "status": "PASS",
+      "evidence": "15 links"
+    },
+    {
+      "id": "V7",
+      "area": "desktop",
+      "requirement": "all interactive controls >= 44x44 tap target",
+      "status": "PASS",
+      "evidence": "30 controls"
+    },
+    {
+      "id": "V8a",
+      "area": "desktop",
+      "requirement": "tap-to-call link tel:+15555550123, number visible, >=52px tall, >=18px text",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" h=56 fs=18 in header"
+    },
+    {
+      "id": "H1",
+      "area": "desktop",
+      "requirement": "hero height is 100svh on desktop, min 640px on mobile",
+      "status": "PASS",
+      "evidence": "hero section 900px, inner 900px, viewport 900px (h-svh min-h-[640px] w-full)"
+    },
+    {
+      "id": "H2",
+      "area": "desktop",
+      "requirement": "marquee region is focusable (tabindex=0) with aria-roledescription + 3px focus ring class",
+      "status": "PASS",
+      "evidence": "{\"role\":\"region\",\"roledesc\":\"image marquee\",\"label\":\"Snow cleared. Worry gone.\",\"tabindex\":\"0\",\"keyshortcuts\":\"ArrowLeft ArrowRight\",\"describedby\":\"ebm-hint-Rpbtb\",\"tabindexValue\":0,\"outlineClass\":true}"
+    },
+    {
+      "id": "H3",
+      "area": "desktop",
+      "requirement": "marquee canvas rendered (WebGL atlas)",
+      "status": "PASS",
+      "evidence": "canvas 1280x900 css 1280x900 webgl=true display=block"
+    },
+    {
+      "id": "H4",
+      "area": "desktop",
+      "requirement": "all 8 /images/snow-N.png decode with naturalWidth 500 and heights 280/281/333/333/247/333/333/327",
+      "status": "PASS",
+      "evidence": "1:500x280 2:500x281 3:500x333 4:500x333 5:500x247 6:500x333 7:500x333 8:500x327"
+    },
+    {
+      "id": "H5",
+      "area": "desktop",
+      "requirement": "all 8 snow-N.png requested with HTTP 200, zero image 404s",
+      "status": "PASS",
+      "evidence": "requested: snow-2.png, snow-1.png, snow-3.png, snow-4.png, snow-5.png, snow-6.png, snow-7.png, snow-8.png"
+    },
+    {
+      "id": "H6",
+      "area": "desktop",
+      "requirement": "hero exposes all 8 photo alt texts to assistive tech (sr-only list)",
+      "status": "PASS",
+      "evidence": "8 alts"
+    },
+    {
+      "id": "H7a",
+      "area": "desktop",
+      "requirement": "hero h1 \"Snow cleared. Worry gone.\" large + bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 72px/700 color=rgb(20, 38, 26)"
+    },
+    {
+      "id": "H7b",
+      "area": "desktop",
+      "requirement": "hero subheadline text present",
+      "status": "PASS",
+      "evidence": "subheadline matches spec"
+    },
+    {
+      "id": "H8a",
+      "area": "desktop",
+      "requirement": "hero primary button \"Get a free quote\" -> #contact, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=235 fs=18 bg=rgb(31, 81, 48) color=rgb(255, 255, 255)"
+    },
+    {
+      "id": "H8b",
+      "area": "desktop",
+      "requirement": "hero outline tap-to-call button \"Call us: (555) 555-0123\" -> tel:+15555550123, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=302 fs=18 bg=oklab(0.999994 0.0000455678 0.0000200868 / 0.95) color=rgb(31, 81, 48)"
+    },
+    {
+      "id": "H9",
+      "area": "desktop",
+      "requirement": "hero buttons side by side on desktop (Call us beside primary)",
+      "status": "PASS",
+      "evidence": "primary top=644 left=365; call top=644 left=613"
+    },
+    {
+      "id": "H10",
+      "area": "desktop",
+      "requirement": "hero marquee region shows focus ring on keyboard focus",
+      "status": "PASS",
+      "evidence": "{\"active\":true,\"boxShadow\":\"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\"}"
+    },
+    {
+      "id": "P1",
+      "area": "desktop",
+      "requirement": "pricing section #pricing aria-labelledby=pricing-heading with h2#pricing-heading",
+      "status": "PASS",
+      "evidence": "h2 \"Clear prices. No surprises.\" 48px/700"
+    },
+    {
+      "id": "P2",
+      "area": "desktop",
+      "requirement": "pricing sits directly after Services and before Testimonials",
+      "status": "PASS",
+      "evidence": "order: hero > how-it-works > services > pricing > testimonials > faq > contact"
+    },
+    {
+      "id": "P3",
+      "area": "desktop",
+      "requirement": "pricing label, heading and subline text",
+      "status": "PASS",
+      "evidence": "\"Simple, honest pricing Clear prices. No surprises. No contracts. Cancel any time.\""
+    },
+    {
+      "id": "P4",
+      "area": "desktop",
+      "requirement": "3 tiers with exact names, prices, periods, popular badge \"Most popular\", and features",
+      "status": "PASS",
+      "evidence": "Single Visit $40/visit (2 features) | Seasonal Care $150/month [Most popular] (4 features) | Full Winter Peace of Mind $380/season (3 features)"
+    },
+    {
+      "id": "P5",
+      "area": "desktop",
+      "requirement": "3 \"Book this plan\" buttons -> #contact, >=56px tall (h-14), >=18px text",
+      "status": "PASS",
+      "evidence": "h=56 fs=18 \"Book this plan\" -> #contact; h=56 fs=18 \"Book this plan\" -> #contact; h=56 fs=18 \"Book this plan\" -> #contact"
+    },
+    {
+      "id": "P6",
+      "area": "desktop",
+      "requirement": "popular card 2px #1F5130 border + #CDE8BF at 30% background",
+      "status": "FAIL",
+      "evidence": "bg=oklab(0.900486 -0.0436153 0.0438072 / 0.3) alpha=null border=2px solid rgb(31, 81, 48)"
+    },
+    {
+      "id": "P6b",
+      "area": "desktop",
+      "requirement": "non-popular cards use solid card surface",
+      "status": "PASS",
+      "evidence": "bg=rgb(255, 255, 255) border=0px rgb(110, 146, 120)"
+    },
+    {
+      "id": "P7",
+      "area": "desktop",
+      "requirement": "no feature text below 16px (18px preferred)",
+      "status": "PASS",
+      "evidence": "min feature font 18px across 9 features"
+    },
+    {
+      "id": "P8",
+      "area": "desktop",
+      "requirement": "feature text contrast >= AA (4.5:1) on its card (incl. mint popular card)",
+      "status": "PASS",
+      "evidence": "min 7.65:1; popular-card features: 7.65, 7.65, 7.65, 7.65:1 (colour rgb(62, 85, 70))"
+    },
+    {
+      "id": "P8b",
+      "area": "desktop",
+      "requirement": "plan name / price / period contrast >= AA on every card",
+      "status": "PASS",
+      "evidence": "Single Visit: 15.89/9.22/8.1:1; Seasonal Care: 15/8.7/7.65:1; Full Winter Peace of Mind: 15.89/9.22/8.1:1"
+    },
+    {
+      "id": "P9",
+      "area": "desktop",
+      "requirement": "pricing is 3 columns at desktop",
+      "status": "PASS",
+      "evidence": "lefts=96,469,843 tops=3237,3225,3237 widths=341,341,341"
+    },
+    {
+      "id": "P9b",
+      "area": "desktop",
+      "requirement": "pricing cards equal heights on desktop",
+      "status": "PASS",
+      "evidence": "heights=538,538,538"
+    },
+    {
+      "id": "P10",
+      "area": "desktop",
+      "requirement": "pricing button shows 3px focus outline",
+      "status": "PASS",
+      "evidence": "{\"active\":true,\"outlineWidth\":3,\"outlineStyle\":\"solid\",\"outlineColor\":\"oklab(0.391022 -0.0688086 0.0362537 / 0.5)\",\"boxShadow\":\"none\"}"
+    },
+    {
+      "id": "V9",
+      "area": "desktop",
+      "requirement": "header is sticky: stays at viewport top after scrolling 1600px",
+      "status": "PASS",
+      "evidence": "position:sticky top:0 height:81"
+    },
+    {
+      "id": "V9b",
+      "area": "desktop",
+      "requirement": "phone tap-to-call visible in header after scrolling",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" top=12 h=56"
+    },
+    {
+      "id": "V10a",
+      "area": "desktop",
+      "requirement": "header logo text \"Antony Helping Hand\" visible",
+      "status": "PASS",
+      "evidence": "Antony Helping Hand Call now: (555) 555-0123 How it works Services Pricing Reviews FAQ Con"
+    },
+    {
+      "id": "V10b",
+      "area": "desktop",
+      "requirement": "header icon from lucide-react",
+      "status": "PASS",
+      "evidence": "svg 32x32 lucide=true aria-hidden=true; svg 0x0 lucide=true aria-hidden=true; svg 24x24 lucide=true aria-hidden=true; svg 0x0 lucide=true aria-hidden=true"
+    },
+    {
+      "id": "V10c",
+      "area": "desktop",
+      "requirement": "header has \"Call now\" tel: button",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" -> tel:+15555550123 h=56 fs=18"
+    },
+    {
+      "id": "K1",
+      "area": "desktop",
+      "requirement": "first Tab focuses skip link, visible in viewport with focus ring",
+      "status": "PASS",
+      "evidence": "\"Skip to main content\" outline 3px solid rgb(31, 81, 48) offset 3px box-shadow=true"
+    },
+    {
+      "id": "K2",
+      "area": "desktop",
+      "requirement": "Enter on skip link moves to main content",
+      "status": "PASS",
+      "evidence": "{\"hash\":\"#main-content\",\"activeTag\":\"MAIN\",\"activeId\":\"main-content\",\"mainTop\":81,\"mainId\":\"main-content\"}"
+    },
+    {
+      "id": "K3",
+      "area": "desktop",
+      "requirement": "keyboard Tab order walks all interactive elements with visible 3px+ focus ring",
+      "status": "PASS",
+      "evidence": "31 stops: A(Skip to main conte) > A(Antony Helping Han) > A(Call now: (555) 55) > A(How it works) > A(Services) > A(Pricing) > A(Reviews) > A(FAQ) > A(Contact) > DIV(Snow cleared. Worr) > A(Get a free quote) > A(Call us: (555) 555) > A(Book this plan) > A(Book this plan) > A(Book this plan) > BUTTON(How do I book a sn) > BUTTON(When will you come) > BUTTON(How much does it c) > BUTTON(Do you use a snowb) > BUTTON(What if I'm n"
+    },
+    {
+      "id": "K4",
+      "area": "desktop",
+      "requirement": "focus outline width >= 3px on every focused control",
+      "status": "PASS",
+      "evidence": "min outline 3px across 31 stops (colours: rgb(31, 81, 48), oklab(0.391022 -0.0688086 0.0362537 / 0.991697), oklab(0.391022 -0.0688086 0.0362537 / 0.979684), oklab(0.391022 -0.0688086 0.0362537 / 0.991963), oklab(0.391022 -0.0688086 0.0362537 / 0.991589), oklab(0.391022 -0.0688086 0.0362537 / 0.991751), oklab(0.391022 -0.0688086 0.0362537 / 0.991643), oklab(0.391022 -0.0688086 0.0362537 / 1))"
+    },
+    {
+      "id": "K5",
+      "area": "desktop",
+      "requirement": "every focused control is within the viewport when focused",
+      "status": "PASS",
+      "evidence": "31 stops"
+    },
+    {
+      "id": "F1",
+      "area": "desktop",
+      "requirement": "FAQ accordion opens with Enter (aria-expanded true, panel visible)",
+      "status": "PASS",
+      "evidence": "expanded false -> true, panel 95px: \"Call or send a quick message. Tell me wh\""
+    },
+    {
+      "id": "F2",
+      "area": "desktop",
+      "requirement": "FAQ accordion closes with Space",
+      "status": "PASS",
+      "evidence": "expanded true -> false"
+    },
+    {
+      "id": "F2b",
+      "area": "desktop",
+      "requirement": "FAQ accordion is single-open (opening item 2 closes item 1)",
+      "status": "PASS",
+      "evidence": "expanded=[false,true,false,false,false,false]"
+    },
+    {
+      "id": "F3",
+      "area": "desktop",
+      "requirement": "FAQ aria-controls ids resolve to panel elements",
+      "status": "PASS",
+      "evidence": "6 accordion buttons: \"How do I book a snow c\"→faq-panel-faq-book, \"When will you come aft\"→faq-panel-faq-when, \"How much does it cost?\"→faq-panel-faq-cost, \"Do you use a snowblowe\"→faq-panel-faq-blower, \"What if I'm not happy \"→faq-panel-faq"
+    },
+    {
+      "id": "F4",
+      "area": "desktop",
+      "requirement": "FAQ panels expose role=region",
+      "status": "PASS",
+      "evidence": "6/6"
+    },
+    {
+      "id": "F5",
+      "area": "desktop",
+      "requirement": "FAQ triggers >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "6 triggers, min h 62px, min fs 20px"
+    },
+    {
+      "id": "F6",
+      "area": "desktop",
+      "requirement": "closed FAQ panels contain no focusable elements",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A1",
+      "area": "desktop",
+      "requirement": "no focusable elements inside aria-hidden containers",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A2",
+      "area": "desktop",
+      "requirement": "landmarks header/main/footer/nav present with accessible nav name",
+      "status": "PASS",
+      "evidence": "navs: Main navigation, Mobile navigation, Footer navigation"
+    },
+    {
+      "id": "A3",
+      "area": "desktop",
+      "requirement": "decorative SVG icons aria-hidden or labelled",
+      "status": "PASS",
+      "evidence": "64 svgs"
+    },
+    {
+      "id": "E1",
+      "area": "desktop",
+      "requirement": "no console errors, page errors or unexpected failed requests",
+      "status": "PASS",
+      "evidence": "expected/labelled 404s: none; console errors: 0"
+    },
+    {
+      "id": "R1",
+      "area": "desktop",
+      "requirement": "prefers-reduced-motion: reduce leaves no animations/transitions > 50ms and no smooth scrolling",
+      "status": "PASS",
+      "evidence": "matches=true, animated=0, scrollBehavior=auto/auto"
+    },
+    {
+      "id": "V11",
+      "area": "desktop",
+      "requirement": "all content visible after scroll (no scroll-reveal elements stuck hidden)",
+      "status": "PASS",
+      "evidence": "none hidden"
+    },
+    {
+      "id": "R2",
+      "area": "reduced-motion",
+      "requirement": "fresh context with reducedMotion=reduce has no animations/transitions > 50ms at load",
+      "status": "PASS",
+      "evidence": "animated=0"
+    }
+  ],
+  "consoleLog": [],
+  "summary": {
+    "pass": 60,
+    "fail": 1,
+    "warn": 0
+  },
+  "finishedAt": "2026-12-16T16:33:54.787Z"
+}

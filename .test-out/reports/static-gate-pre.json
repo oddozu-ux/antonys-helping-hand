@@ -1,0 +1,249 @@
+{
+  "root": "C:\\dsh site builder",
+  "htmlSource": "",
+  "results": [
+    {
+      "area": "A. Project setup",
+      "id": "A1",
+      "requirement": "package.json has Next.js, React, TypeScript, Tailwind, lucide-react",
+      "status": "PASS",
+      "evidence": "next@16.5.2 react@19.3.1 typescript@^5 tailwindcss@4.3.3 lucide-react@^1.93.0"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A1b",
+      "requirement": "npm scripts build/start/dev present",
+      "status": "PASS",
+      "evidence": "{\"dev\":\"next dev\",\"build\":\"next build\",\"start\":\"next start\",\"lint\":\"eslint\"}"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A2",
+      "requirement": "Next.js App Router (app/layout.tsx, app/page.tsx)",
+      "status": "PASS",
+      "evidence": "app/layout.tsx, app/page.tsx exist"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A2b",
+      "requirement": "app/globals.css exists",
+      "status": "PASS",
+      "evidence": "app/globals.css"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A3",
+      "requirement": "components.json present (shadcn init) with components alias to @/components/ui",
+      "status": "PASS",
+      "evidence": "aliases={\"components\":\"@/components\",\"utils\":\"@/lib/utils\",\"ui\":\"@/components/ui\",\"lib\":\"@/lib\",\"hooks\":\"@/hooks\"}"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-button",
+      "requirement": "components/ui/button.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/button.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-card",
+      "requirement": "components/ui/card.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/card.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A4-badge",
+      "requirement": "components/ui/badge.tsx present",
+      "status": "PASS",
+      "evidence": "components/ui/badge.tsx"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A5",
+      "requirement": "lib/utils.ts exports cn",
+      "status": "PASS",
+      "evidence": "lib/utils.ts"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A6",
+      "requirement": "lucide-react icons used in source",
+      "status": "PASS",
+      "evidence": "components/hero-section.tsx:1 [Phone, Snowflake]; components/site/call-button.tsx:2 [Phone]; components/site/contact-cta.tsx:1 [Clock, Mail, MapPin, Phone]; components/site/faq.tsx:4 [ChevronDown]; components/site/footer.tsx:1 [Clock, Mail, MapPin, Phone, Snowflake]; components/site/pricing.tsx:1 [Check]; components/site/testimonials.tsx:1 [Star]"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A7",
+      "requirement": "tsconfig maps @/* to ./*",
+      "status": "PASS",
+      "evidence": "@/* -> ./*"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A8",
+      "requirement": "all @/ imports resolve to files",
+      "status": "FAIL",
+      "evidence": "app/page.tsx:1 @/components/site/header; app/page.tsx:3 @/components/site/how-it-works; app/page.tsx:4 @/components/site/services"
+    },
+    {
+      "area": "A. Project setup",
+      "id": "A8b",
+      "requirement": "shadcn components/ui imported by app code",
+      "status": "PASS",
+      "evidence": ".handoff/demo.tsx:1 @/components/ui/edge-blur-marquee-hero; .handoff/edge-blur-marquee-hero.tsx:1034 @/components/ui/edge-blur-marquee-hero; components/hero-section.tsx:3 @/components/ui/edge-blur-marquee-hero; components/site/call-button.tsx:4 @/components/ui/button; components/site/pricing.tsx:5 @/components/ui/badge; components/site/pricing.tsx:6 @/components/ui/button; components/site/pricing.tsx:7 @/components/ui/card; components/site/testimonials.tsx:4 @/components/ui/card"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B1",
+      "requirement": "next/font/google legible sans (Atkinson Hyperlegible or Nunito Sans)",
+      "status": "PASS",
+      "evidence": "app/layout.tsx:2 Atkinson_Hyperlegible"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B2",
+      "requirement": "font loaded with weights 400+700, display swap, CSS variable",
+      "status": "PASS",
+      "evidence": "weight:[400,700] display:swap variable:--font-atkinson"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B3",
+      "requirement": "font variable wired onto html/body",
+      "status": "PASS",
+      "evidence": "<html lang=\"en\" className={`${atkinson.variable} h-full antialiased`}> <body className=\"flex min-h-full flex-col bg-background font-sans text-foreground\">"
+    },
+    {
+      "area": "B. Fonts via next/font",
+      "id": "B4",
+      "requirement": "Tailwind --font-sans wired in globals.css",
+      "status": "PASS",
+      "evidence": "globals.css:82"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C1",
+      "requirement": "WCAG contrast token checks (contrast.mjs)",
+      "status": "PASS",
+      "evidence": "evaluateContrast() — all required pairs and :root token values pass"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C2",
+      "requirement": "base body font-size >= 18px",
+      "status": "PASS",
+      "evidence": "globals.css:105 font-size 18px"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C3",
+      "requirement": "base body line-height >= 1.6",
+      "status": "PASS",
+      "evidence": "line-height 1.6"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C4",
+      "requirement": ":focus-visible has 3px solid outline in ring colour (#1F5130)",
+      "status": "PASS",
+      "evidence": "globals.css:108 :focus-visible { outline: 3px solid var(--ring); outline-offset 3px }"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C5",
+      "requirement": "prefers-reduced-motion handled globally in CSS",
+      "status": "PASS",
+      "evidence": "globals.css:161"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C6",
+      "requirement": "soft green gradient utilities defined in CSS",
+      "status": "PASS",
+      "evidence": "globals.css:207"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C7",
+      "requirement": "--ring set in :root",
+      "status": "PASS",
+      "evidence": "--ring: #1F5130"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C8",
+      "requirement": "large tap-target class hits in source (browser gate measures real px)",
+      "status": "INFO",
+      "evidence": "components/hero-section.tsx:76, components/hero-section.tsx:83, components/site/call-button.tsx:47, components/site/contact-cta.tsx:46, components/site/contact-cta.tsx:60, components/site/faq.tsx:54, components/site/footer.tsx:42, components/ui/button.tsx:38, components/ui/button.tsx:39, components/ui/button.tsx:40 …(+1)"
+    },
+    {
+      "area": "C. Theme & CSS",
+      "id": "C9",
+      "requirement": "shadcn button size variants",
+      "status": "INFO",
+      "evidence": "size classes include tall variants (measured in browser gate)"
+    },
+    {
+      "area": "D. Rendered HTML",
+      "id": "D0",
+      "requirement": "HTML source available",
+      "status": "WARN",
+      "evidence": "no --base-url / --html given and .next/server/app/index.html not found; rendered-HTML checks skipped"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F1",
+      "requirement": "hero-section.tsx wires EdgeBlurMarqueeHero with the user's settings, 3 rows of snow photos, children with primary + tap-to-call button, 100svh/min 640px",
+      "status": "PASS",
+      "evidence": "components/hero-section.tsx (4166 chars)"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F2",
+      "requirement": "rowImages use snow-1..snow-8 with row 3 repeating snow-1 and the user's exact alt texts",
+      "status": "PASS",
+      "evidence": "sequence 1,2,3,4,5,6,7,8,1"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F3",
+      "requirement": "hero buttons stack on mobile and sit side by side from sm/md",
+      "status": "PASS",
+      "evidence": "flex-col + sm/md:flex-row"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F4",
+      "requirement": "components/ui/edge-blur-marquee-hero.tsx is a client default export with WebGL canvas + 3px focus-visible ring",
+      "status": "PASS",
+      "evidence": "client=true default=true focus3px=true canvas=true"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F5",
+      "requirement": "marquee packs images into a canvas atlas for WebGL (same-origin images)",
+      "status": "PASS",
+      "evidence": "atlas/texImage2D/createImageBitmap present"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F6",
+      "requirement": "no placeholder image generator/usage (real photos only)",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "area": "F. Hero & photos",
+      "id": "F7",
+      "requirement": "public/images/snow-1..8.png exist with the user's photo sizes/dimensions",
+      "status": "PASS",
+      "evidence": "8/8 match (238689/214277/172021/243395/202232/159185/165850/164776 bytes; 500x280/281/333/333/247/333/333/327)"
+    }
+  ],
+  "summary": {
+    "pass": 30,
+    "fail": 1,
+    "warn": 1
+  }
+}

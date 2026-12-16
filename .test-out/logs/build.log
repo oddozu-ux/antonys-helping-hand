@@ -1,0 +1,20 @@
+﻿
+> antony-helping-hand@0.1.0 build
+> next build
+
+▲ Next.js 16.5.2 (Turbopack)
+✓ Running next.config.ts took 229ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.4s
+  Running TypeScript ...
+npm.cmd : spawn EPERM
+At line:1 char:421
++ ... stics.Stopwatch]::StartNew(); $out = & npm.cmd run build 2>&1 | Out-S ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (spawn EPERM:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

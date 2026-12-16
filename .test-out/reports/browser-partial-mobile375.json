@@ -1,0 +1,778 @@
+{
+  "baseUrl": "http://127.0.0.1:3100",
+  "viewport": "mobile375",
+  "browser": {
+    "executable": "C:/Users/User/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe",
+    "version": "156.0.8078.4"
+  },
+  "results": [
+    {
+      "id": "H0",
+      "area": "assets",
+      "requirement": "public/images/snow-1..8.png are the user's photos (exact byte sizes + PNG 500px widths/heights 280/281/333/333/247/333/333/327)",
+      "status": "PASS",
+      "evidence": "snow-1.png 238689B 500x280; snow-2.png 214277B 500x281; snow-3.png 172021B 500x333; snow-4.png 243395B 500x333; snow-5.png 202232B 500x247; snow-6.png 159185B 500x333; snow-7.png 165850B 500x333; snow-8.png 164776B 500x327"
+    },
+    {
+      "id": "B0",
+      "area": "mobile390",
+      "requirement": "GET / returns 200",
+      "status": "PASS",
+      "evidence": "HTTP 200 http://127.0.0.1:3100/"
+    },
+    {
+      "id": "V1",
+      "area": "mobile390",
+      "requirement": "no horizontal overflow",
+      "status": "PASS",
+      "evidence": "scrollWidth 390 <= viewport 390"
+    },
+    {
+      "id": "V2",
+      "area": "mobile390",
+      "requirement": "body font-size >= 18px and line-height >= 1.6",
+      "status": "PASS",
+      "evidence": "18px / 28.8px = 1.6 (font: \"Atkinson Hyperlegible\", \"Atkinson Hyperlegible Fallback\", \"Segoe UI\", Roboto, \")"
+    },
+    {
+      "id": "V3",
+      "area": "mobile390",
+      "requirement": "computed text contrast WCAG AA for all text nodes",
+      "status": "PASS",
+      "evidence": "174 text elements, 15 over gradients (approximated by solid layer beneath)"
+    },
+    {
+      "id": "V4",
+      "area": "mobile390",
+      "requirement": "no text below 16px",
+      "status": "PASS",
+      "evidence": "min text font-size 16px"
+    },
+    {
+      "id": "V5a",
+      "area": "mobile390",
+      "requirement": "single h1, large and bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 36px/700"
+    },
+    {
+      "id": "V5b",
+      "area": "mobile390",
+      "requirement": "section h2 headings large and bold",
+      "status": "PASS",
+      "evidence": "6 h2s, min 30px, weights 700"
+    },
+    {
+      "id": "V6",
+      "area": "mobile390",
+      "requirement": "all buttons/CTA links >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "17 controls, min height 52px, min font 18px"
+    },
+    {
+      "id": "V6b",
+      "area": "mobile390",
+      "requirement": "all links >= 18px text",
+      "status": "PASS",
+      "evidence": "9 links"
+    },
+    {
+      "id": "V7",
+      "area": "mobile390",
+      "requirement": "all interactive controls >= 44x44 tap target",
+      "status": "PASS",
+      "evidence": "26 controls"
+    },
+    {
+      "id": "V8a",
+      "area": "mobile390",
+      "requirement": "tap-to-call link tel:+15555550123, number visible, >=52px tall, >=18px text",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" h=56 fs=18 in header"
+    },
+    {
+      "id": "H1",
+      "area": "mobile390",
+      "requirement": "hero height is 100svh on desktop, min 640px on mobile",
+      "status": "PASS",
+      "evidence": "hero section 844px, inner 844px, viewport 844px (h-svh min-h-[640px] w-full)"
+    },
+    {
+      "id": "H2",
+      "area": "mobile390",
+      "requirement": "marquee region is focusable (tabindex=0) with aria-roledescription + 3px focus ring class",
+      "status": "PASS",
+      "evidence": "{\"role\":\"region\",\"roledesc\":\"image marquee\",\"label\":\"Snow cleared. Worry gone.\",\"tabindex\":\"0\",\"keyshortcuts\":\"ArrowLeft ArrowRight\",\"describedby\":\"ebm-hint-Rpbtb\",\"tabindexValue\":0,\"outlineClass\":true}"
+    },
+    {
+      "id": "H3",
+      "area": "mobile390",
+      "requirement": "marquee canvas rendered (WebGL atlas)",
+      "status": "PASS",
+      "evidence": "canvas 390x844 css 390x844 webgl=true display=block"
+    },
+    {
+      "id": "H4",
+      "area": "mobile390",
+      "requirement": "all 8 /images/snow-N.png decode with naturalWidth 500 and heights 280/281/333/333/247/333/333/327",
+      "status": "PASS",
+      "evidence": "1:500x280 2:500x281 3:500x333 4:500x333 5:500x247 6:500x333 7:500x333 8:500x327"
+    },
+    {
+      "id": "H5",
+      "area": "mobile390",
+      "requirement": "all 8 snow-N.png requested with HTTP 200, zero image 404s",
+      "status": "PASS",
+      "evidence": "requested: snow-1.png, snow-2.png, snow-3.png, snow-4.png, snow-5.png, snow-6.png, snow-7.png, snow-8.png"
+    },
+    {
+      "id": "H6",
+      "area": "mobile390",
+      "requirement": "hero exposes all 8 photo alt texts to assistive tech (sr-only list)",
+      "status": "PASS",
+      "evidence": "8 alts"
+    },
+    {
+      "id": "H7a",
+      "area": "mobile390",
+      "requirement": "hero h1 \"Snow cleared. Worry gone.\" large + bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 36px/700 color=rgb(20, 38, 26)"
+    },
+    {
+      "id": "H7b",
+      "area": "mobile390",
+      "requirement": "hero subheadline text present",
+      "status": "PASS",
+      "evidence": "subheadline matches spec"
+    },
+    {
+      "id": "H8a",
+      "area": "mobile390",
+      "requirement": "hero primary button \"Get a free quote\" -> #contact, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=350 fs=18 bg=rgb(31, 81, 48) color=rgb(255, 255, 255)"
+    },
+    {
+      "id": "H8b",
+      "area": "mobile390",
+      "requirement": "hero outline tap-to-call button \"Call us: (555) 555-0123\" -> tel:+15555550123, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=350 fs=18 bg=oklab(0.999994 0.0000455678 0.0000200868 / 0.95) color=rgb(31, 81, 48)"
+    },
+    {
+      "id": "H9",
+      "area": "mobile390",
+      "requirement": "hero buttons stacked vertically on mobile",
+      "status": "PASS",
+      "evidence": "primary top=602 h=56; call top=670"
+    },
+    {
+      "id": "H10",
+      "area": "mobile390",
+      "requirement": "hero marquee region shows focus ring on keyboard focus",
+      "status": "PASS",
+      "evidence": "{\"active\":true,\"boxShadow\":\"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\"}"
+    },
+    {
+      "id": "V9",
+      "area": "mobile390",
+      "requirement": "header is sticky: stays at viewport top after scrolling 1600px",
+      "status": "PASS",
+      "evidence": "position:sticky top:0 height:141"
+    },
+    {
+      "id": "V9b",
+      "area": "mobile390",
+      "requirement": "phone tap-to-call visible in header after scrolling",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" top=74 h=56"
+    },
+    {
+      "id": "V10a",
+      "area": "mobile390",
+      "requirement": "header logo text \"Antony Helping Hand\" visible",
+      "status": "PASS",
+      "evidence": "Antony Helping Hand Menu Call now: (555) 555-0123"
+    },
+    {
+      "id": "V10b",
+      "area": "mobile390",
+      "requirement": "header icon from lucide-react",
+      "status": "PASS",
+      "evidence": "svg 28x28 lucide=true aria-hidden=true; svg 24x24 lucide=true aria-hidden=true; svg 24x24 lucide=true aria-hidden=true; svg 0x0 lucide=true aria-hidden=true"
+    },
+    {
+      "id": "V10c",
+      "area": "mobile390",
+      "requirement": "header has \"Call now\" tel: button",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" -> tel:+15555550123 h=56 fs=18"
+    },
+    {
+      "id": "M2",
+      "area": "mobile390",
+      "requirement": "mobile menu toggle is a large tap target (>=52px, >=18px text or aria-label)",
+      "status": "PASS",
+      "evidence": "{\"text\":\"Menu\",\"ariaLabel\":\"Open menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\",\"h\":56,\"w\":104,\"fs\":18,\"display\":\"flex\"}"
+    },
+    {
+      "id": "M3",
+      "area": "mobile390",
+      "requirement": "mobile menu opens: aria-expanded=true, controlled panel visible",
+      "status": "PASS",
+      "evidence": "controls=mobile-menu links=9"
+    },
+    {
+      "id": "M4",
+      "area": "mobile390",
+      "requirement": "mobile menu links are large tap targets (>=44px)",
+      "status": "PASS",
+      "evidence": "7 links, min 52px tall; Antony Helping Hand | How it works | Services | Pricing | Reviews | FAQ | Contact"
+    },
+    {
+      "id": "M4b",
+      "area": "mobile390",
+      "requirement": "mobile menu links >= 18px text",
+      "status": "PASS",
+      "evidence": "min 18px"
+    },
+    {
+      "id": "M5",
+      "area": "mobile390",
+      "requirement": "Escape closes mobile menu (aria-expanded=false, panel hidden)",
+      "status": "PASS",
+      "evidence": "active after Esc: BUTTON:Open menu (focus returned to toggle: true)"
+    },
+    {
+      "id": "M5b",
+      "area": "mobile390",
+      "requirement": "focus returns to menu toggle after Escape",
+      "status": "PASS",
+      "evidence": "BUTTON:Open menu"
+    },
+    {
+      "id": "M6",
+      "area": "mobile390",
+      "requirement": "menu toggle opens and closes repeatedly",
+      "status": "PASS",
+      "evidence": "expanded true -> false"
+    },
+    {
+      "id": "M7",
+      "area": "mobile390",
+      "requirement": "menu opens with keyboard (Enter on toggle)",
+      "status": "PASS",
+      "evidence": "active=BUTTON Close menu"
+    },
+    {
+      "id": "K1",
+      "area": "mobile390",
+      "requirement": "first Tab focuses skip link, visible in viewport with focus ring",
+      "status": "PASS",
+      "evidence": "\"Skip to main content\" outline 3px solid rgb(31, 81, 48) offset 3px box-shadow=true"
+    },
+    {
+      "id": "K2",
+      "area": "mobile390",
+      "requirement": "Enter on skip link moves to main content",
+      "status": "PASS",
+      "evidence": "{\"hash\":\"#main-content\",\"activeTag\":\"MAIN\",\"activeId\":\"main-content\",\"mainTop\":96,\"mainId\":\"main-content\"}"
+    },
+    {
+      "id": "K3",
+      "area": "mobile390",
+      "requirement": "keyboard Tab order walks all interactive elements with visible 3px+ focus ring",
+      "status": "PASS",
+      "evidence": "27 stops: A(Skip to main conte) > A(Antony Helping Han) > BUTTON(Menu) > A(Call now: (555) 55) > DIV(Snow cleared. Worr) > A(Get a free quote) > A(Call us: (555) 555) > A(Ask about this pla) > A(Get a free quote —) > A(Ask about this pla) > A(Call now (555) 555) > BUTTON(How do I book a sn) > BUTTON(When will you come) > BUTTON(How much does it c) > BUTTON(Do you use a snowb) > BUTTON(What if I'm not ha) > BUTTON(Which areas d"
+    },
+    {
+      "id": "K4",
+      "area": "mobile390",
+      "requirement": "focus outline width >= 3px on every focused control",
+      "status": "PASS",
+      "evidence": "min outline 3px across 27 stops (colours: rgb(31, 81, 48), oklab(0.391022 -0.0688086 0.0362537 / 0.960198), oklab(0.391022 -0.0688086 0.0362537 / 0.96034), oklab(0.391022 -0.0688086 0.0362537 / 0.931458), oklab(0.391022 -0.0688086 0.0362537 / 0.931034), oklab(0.391022 -0.0688086 0.0362537 / 0.931246), oklab(0.391022 -0.0688086 0.0362537 / 0.960483), oklab(0.391022 -0.0688086 0.0362537 / 0.996511), oklab(0.391022 -0.0688086 0.0362537 / 0.98443), oklab(0.391022 -0.0688086 0.0362537 / 0.984534), oklab(0.391022 -0.0688086 0.0362537 / 0.996496), oklab(0.391022 -0.0688086 0.0362537 / 0.996467))"
+    },
+    {
+      "id": "K5",
+      "area": "mobile390",
+      "requirement": "every focused control is within the viewport when focused",
+      "status": "WARN",
+      "evidence": "\"Ask about this plan — Driveway\" rect 44,4956 302x53; \"Get a free quote — Driveway + walkway\" rect 46,5236 298x52; \"Ask about this plan — Whole property\" rect 44,5564 302x53; \"Call now (555) 555-0123\" rect 45,5622 300x59; \"How do I book a snow clearing?\" rect 20,7244 350x90"
+    },
+    {
+      "id": "F1",
+      "area": "mobile390",
+      "requirement": "FAQ accordion opens with Enter (aria-expanded true, panel visible)",
+      "status": "PASS",
+      "evidence": "expanded false -> true, panel 124px: \"Call or send a quick message. Tell me wh\""
+    },
+    {
+      "id": "F2",
+      "area": "mobile390",
+      "requirement": "FAQ accordion closes with Space",
+      "status": "PASS",
+      "evidence": "expanded true -> false"
+    },
+    {
+      "id": "F2b",
+      "area": "mobile390",
+      "requirement": "FAQ accordion is single-open (opening item 2 closes item 1)",
+      "status": "PASS",
+      "evidence": "expanded=[false,true,false,false,false,false]"
+    },
+    {
+      "id": "F3",
+      "area": "mobile390",
+      "requirement": "FAQ aria-controls ids resolve to panel elements",
+      "status": "PASS",
+      "evidence": "6 accordion buttons: \"How do I book a snow c\"→?, \"When will you come aft\"→?, \"How much does it cost?\"→?, \"Do you use a snowblowe\"→?, \"What if I'm not happy \"→?, \"Which areas do you cov\"→?"
+    },
+    {
+      "id": "F4",
+      "area": "mobile390",
+      "requirement": "FAQ panels expose role=region",
+      "status": "PASS",
+      "evidence": "6/6"
+    },
+    {
+      "id": "F5",
+      "area": "mobile390",
+      "requirement": "FAQ triggers >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "6 triggers, min h 62px, min fs 18px"
+    },
+    {
+      "id": "F6",
+      "area": "mobile390",
+      "requirement": "closed FAQ panels contain no focusable elements",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A1",
+      "area": "mobile390",
+      "requirement": "no focusable elements inside aria-hidden containers",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A2",
+      "area": "mobile390",
+      "requirement": "landmarks header/main/footer/nav present with accessible nav name",
+      "status": "PASS",
+      "evidence": "navs: Main navigation, Mobile navigation, Footer navigation"
+    },
+    {
+      "id": "A3",
+      "area": "mobile390",
+      "requirement": "decorative SVG icons aria-hidden or labelled",
+      "status": "PASS",
+      "evidence": "67 svgs"
+    },
+    {
+      "id": "E1",
+      "area": "mobile390",
+      "requirement": "no console errors, page errors or unexpected failed requests",
+      "status": "PASS",
+      "evidence": "expected/labelled 404s: none; console errors: 0"
+    },
+    {
+      "id": "R1",
+      "area": "mobile390",
+      "requirement": "prefers-reduced-motion: reduce leaves no animations/transitions > 50ms and no smooth scrolling",
+      "status": "PASS",
+      "evidence": "matches=true, animated=0, scrollBehavior=auto/auto"
+    },
+    {
+      "id": "V11",
+      "area": "mobile390",
+      "requirement": "all content visible after scroll (no scroll-reveal elements stuck hidden)",
+      "status": "PASS",
+      "evidence": "none hidden"
+    },
+    {
+      "id": "B0",
+      "area": "mobile375",
+      "requirement": "GET / returns 200",
+      "status": "PASS",
+      "evidence": "HTTP 200 http://127.0.0.1:3100/"
+    },
+    {
+      "id": "V1",
+      "area": "mobile375",
+      "requirement": "no horizontal overflow",
+      "status": "PASS",
+      "evidence": "scrollWidth 375 <= viewport 375"
+    },
+    {
+      "id": "V2",
+      "area": "mobile375",
+      "requirement": "body font-size >= 18px and line-height >= 1.6",
+      "status": "PASS",
+      "evidence": "18px / 28.8px = 1.6 (font: \"Atkinson Hyperlegible\", \"Atkinson Hyperlegible Fallback\", \"Segoe UI\", Roboto, \")"
+    },
+    {
+      "id": "V3",
+      "area": "mobile375",
+      "requirement": "computed text contrast WCAG AA for all text nodes",
+      "status": "PASS",
+      "evidence": "174 text elements, 15 over gradients (approximated by solid layer beneath)"
+    },
+    {
+      "id": "V4",
+      "area": "mobile375",
+      "requirement": "no text below 16px",
+      "status": "PASS",
+      "evidence": "min text font-size 16px"
+    },
+    {
+      "id": "V5a",
+      "area": "mobile375",
+      "requirement": "single h1, large and bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 36px/700"
+    },
+    {
+      "id": "V5b",
+      "area": "mobile375",
+      "requirement": "section h2 headings large and bold",
+      "status": "PASS",
+      "evidence": "6 h2s, min 30px, weights 700"
+    },
+    {
+      "id": "V6",
+      "area": "mobile375",
+      "requirement": "all buttons/CTA links >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "17 controls, min height 52px, min font 18px"
+    },
+    {
+      "id": "V6b",
+      "area": "mobile375",
+      "requirement": "all links >= 18px text",
+      "status": "PASS",
+      "evidence": "9 links"
+    },
+    {
+      "id": "V7",
+      "area": "mobile375",
+      "requirement": "all interactive controls >= 44x44 tap target",
+      "status": "PASS",
+      "evidence": "26 controls"
+    },
+    {
+      "id": "V8a",
+      "area": "mobile375",
+      "requirement": "tap-to-call link tel:+15555550123, number visible, >=52px tall, >=18px text",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" h=56 fs=18 in header"
+    },
+    {
+      "id": "H1",
+      "area": "mobile375",
+      "requirement": "hero height is 100svh on desktop, min 640px on mobile",
+      "status": "PASS",
+      "evidence": "hero section 812px, inner 812px, viewport 812px (h-svh min-h-[640px] w-full)"
+    },
+    {
+      "id": "H2",
+      "area": "mobile375",
+      "requirement": "marquee region is focusable (tabindex=0) with aria-roledescription + 3px focus ring class",
+      "status": "PASS",
+      "evidence": "{\"role\":\"region\",\"roledesc\":\"image marquee\",\"label\":\"Snow cleared. Worry gone.\",\"tabindex\":\"0\",\"keyshortcuts\":\"ArrowLeft ArrowRight\",\"describedby\":\"ebm-hint-Rpbtb\",\"tabindexValue\":0,\"outlineClass\":true}"
+    },
+    {
+      "id": "H3",
+      "area": "mobile375",
+      "requirement": "marquee canvas rendered (WebGL atlas)",
+      "status": "PASS",
+      "evidence": "canvas 375x812 css 375x812 webgl=true display=block"
+    },
+    {
+      "id": "H4",
+      "area": "mobile375",
+      "requirement": "all 8 /images/snow-N.png decode with naturalWidth 500 and heights 280/281/333/333/247/333/333/327",
+      "status": "PASS",
+      "evidence": "1:500x280 2:500x281 3:500x333 4:500x333 5:500x247 6:500x333 7:500x333 8:500x327"
+    },
+    {
+      "id": "H5",
+      "area": "mobile375",
+      "requirement": "all 8 snow-N.png requested with HTTP 200, zero image 404s",
+      "status": "PASS",
+      "evidence": "requested: snow-1.png, snow-2.png, snow-3.png, snow-4.png, snow-6.png, snow-5.png, snow-7.png, snow-8.png"
+    },
+    {
+      "id": "H6",
+      "area": "mobile375",
+      "requirement": "hero exposes all 8 photo alt texts to assistive tech (sr-only list)",
+      "status": "PASS",
+      "evidence": "8 alts"
+    },
+    {
+      "id": "H7a",
+      "area": "mobile375",
+      "requirement": "hero h1 \"Snow cleared. Worry gone.\" large + bold",
+      "status": "PASS",
+      "evidence": "h1 \"Snow cleared. Worry gone.\" 36px/700 color=rgb(20, 38, 26)"
+    },
+    {
+      "id": "H7b",
+      "area": "mobile375",
+      "requirement": "hero subheadline text present",
+      "status": "PASS",
+      "evidence": "subheadline matches spec"
+    },
+    {
+      "id": "H8a",
+      "area": "mobile375",
+      "requirement": "hero primary button \"Get a free quote\" -> #contact, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=335 fs=18 bg=rgb(31, 81, 48) color=rgb(255, 255, 255)"
+    },
+    {
+      "id": "H8b",
+      "area": "mobile375",
+      "requirement": "hero outline tap-to-call button \"Call us: (555) 555-0123\" -> tel:+15555550123, >=52px, >=18px",
+      "status": "PASS",
+      "evidence": "h=56 w=335 fs=18 bg=oklab(0.999994 0.0000455678 0.0000200868 / 0.95) color=rgb(31, 81, 48)"
+    },
+    {
+      "id": "H9",
+      "area": "mobile375",
+      "requirement": "hero buttons stacked vertically on mobile",
+      "status": "PASS",
+      "evidence": "primary top=586 h=56; call top=654"
+    },
+    {
+      "id": "H10",
+      "area": "mobile375",
+      "requirement": "hero marquee region shows focus ring on keyboard focus",
+      "status": "PASS",
+      "evidence": "{\"active\":true,\"boxShadow\":\"rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0\",\"outlineWidth\":\"3px\",\"outlineStyle\":\"solid\"}"
+    },
+    {
+      "id": "V9",
+      "area": "mobile375",
+      "requirement": "header is sticky: stays at viewport top after scrolling 1600px",
+      "status": "PASS",
+      "evidence": "position:sticky top:0 height:141"
+    },
+    {
+      "id": "V9b",
+      "area": "mobile375",
+      "requirement": "phone tap-to-call visible in header after scrolling",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" top=74 h=56"
+    },
+    {
+      "id": "V10a",
+      "area": "mobile375",
+      "requirement": "header logo text \"Antony Helping Hand\" visible",
+      "status": "PASS",
+      "evidence": "Antony Helping Hand Menu Call now: (555) 555-0123"
+    },
+    {
+      "id": "V10b",
+      "area": "mobile375",
+      "requirement": "header icon from lucide-react",
+      "status": "PASS",
+      "evidence": "svg 28x28 lucide=true aria-hidden=true; svg 24x24 lucide=true aria-hidden=true; svg 24x24 lucide=true aria-hidden=true; svg 0x0 lucide=true aria-hidden=true"
+    },
+    {
+      "id": "V10c",
+      "area": "mobile375",
+      "requirement": "header has \"Call now\" tel: button",
+      "status": "PASS",
+      "evidence": "\"Call now: (555) 555-0123\" -> tel:+15555550123 h=56 fs=18"
+    },
+    {
+      "id": "M2",
+      "area": "mobile375",
+      "requirement": "mobile menu toggle is a large tap target (>=52px, >=18px text or aria-label)",
+      "status": "PASS",
+      "evidence": "{\"text\":\"Menu\",\"ariaLabel\":\"Open menu\",\"expanded\":\"false\",\"controls\":\"mobile-menu\",\"h\":56,\"w\":104,\"fs\":18,\"display\":\"flex\"}"
+    },
+    {
+      "id": "M3",
+      "area": "mobile375",
+      "requirement": "mobile menu opens: aria-expanded=true, controlled panel visible",
+      "status": "PASS",
+      "evidence": "controls=mobile-menu links=9"
+    },
+    {
+      "id": "M4",
+      "area": "mobile375",
+      "requirement": "mobile menu links are large tap targets (>=44px)",
+      "status": "PASS",
+      "evidence": "7 links, min 52px tall; Antony Helping Hand | How it works | Services | Pricing | Reviews | FAQ | Contact"
+    },
+    {
+      "id": "M4b",
+      "area": "mobile375",
+      "requirement": "mobile menu links >= 18px text",
+      "status": "PASS",
+      "evidence": "min 18px"
+    },
+    {
+      "id": "M5",
+      "area": "mobile375",
+      "requirement": "Escape closes mobile menu (aria-expanded=false, panel hidden)",
+      "status": "PASS",
+      "evidence": "active after Esc: BUTTON:Open menu (focus returned to toggle: true)"
+    },
+    {
+      "id": "M5b",
+      "area": "mobile375",
+      "requirement": "focus returns to menu toggle after Escape",
+      "status": "PASS",
+      "evidence": "BUTTON:Open menu"
+    },
+    {
+      "id": "M6",
+      "area": "mobile375",
+      "requirement": "menu toggle opens and closes repeatedly",
+      "status": "PASS",
+      "evidence": "expanded true -> false"
+    },
+    {
+      "id": "M7",
+      "area": "mobile375",
+      "requirement": "menu opens with keyboard (Enter on toggle)",
+      "status": "PASS",
+      "evidence": "active=BUTTON Close menu"
+    },
+    {
+      "id": "K1",
+      "area": "mobile375",
+      "requirement": "first Tab focuses skip link, visible in viewport with focus ring",
+      "status": "PASS",
+      "evidence": "\"Skip to main content\" outline 3px solid rgb(31, 81, 48) offset 3px box-shadow=true"
+    },
+    {
+      "id": "K2",
+      "area": "mobile375",
+      "requirement": "Enter on skip link moves to main content",
+      "status": "PASS",
+      "evidence": "{\"hash\":\"#main-content\",\"activeTag\":\"MAIN\",\"activeId\":\"main-content\",\"mainTop\":96,\"mainId\":\"main-content\"}"
+    },
+    {
+      "id": "K3",
+      "area": "mobile375",
+      "requirement": "keyboard Tab order walks all interactive elements with visible 3px+ focus ring",
+      "status": "PASS",
+      "evidence": "27 stops: A(Skip to main conte) > A(Antony Helping Han) > BUTTON(Menu) > A(Call now: (555) 55) > DIV(Snow cleared. Worr) > A(Get a free quote) > A(Call us: (555) 555) > A(Ask about this pla) > A(Get a free quote —) > A(Ask about this pla) > A(Call now (555) 555) > BUTTON(How do I book a sn) > BUTTON(When will you come) > BUTTON(How much does it c) > BUTTON(Do you use a snowb) > BUTTON(What if I'm not ha) > BUTTON(Which areas d"
+    },
+    {
+      "id": "K4",
+      "area": "mobile375",
+      "requirement": "focus outline width >= 3px on every focused control",
+      "status": "PASS",
+      "evidence": "min outline 3px across 27 stops (colours: rgb(31, 81, 48), oklab(0.391022 -0.0688086 0.0362537 / 0.931034), oklab(0.391022 -0.0688086 0.0362537 / 0.931246), oklab(0.391022 -0.0688086 0.0362537 / 0.960483), oklab(0.391022 -0.0688086 0.0362537 / 0.984534), oklab(0.391022 -0.0688086 0.0362537 / 0.996511), oklab(0.391022 -0.0688086 0.0362537 / 0.984326), oklab(0.391022 -0.0688086 0.0362537 / 0.996467), oklab(0.391022 -0.0688086 0.0362537 / 0.99654), oklab(0.391022 -0.0688086 0.0362537 / 0.996526))"
+    },
+    {
+      "id": "K5",
+      "area": "mobile375",
+      "requirement": "every focused control is within the viewport when focused",
+      "status": "WARN",
+      "evidence": "\"Ask about this plan — Driveway\" rect 44,4950 287x53; \"Get a free quote — Driveway + walkway\" rect 46,5288 283x52; \"Ask about this plan — Whole property\" rect 44,5702 287x53; \"Call now (555) 555-0123\" rect 45,5790 285x59; \"How do I book a snow clearing?\" rect 20,7507 335x90"
+    },
+    {
+      "id": "F1",
+      "area": "mobile375",
+      "requirement": "FAQ accordion opens with Enter (aria-expanded true, panel visible)",
+      "status": "PASS",
+      "evidence": "expanded false -> true, panel 124px: \"Call or send a quick message. Tell me wh\""
+    },
+    {
+      "id": "F2",
+      "area": "mobile375",
+      "requirement": "FAQ accordion closes with Space",
+      "status": "PASS",
+      "evidence": "expanded true -> false"
+    },
+    {
+      "id": "F2b",
+      "area": "mobile375",
+      "requirement": "FAQ accordion is single-open (opening item 2 closes item 1)",
+      "status": "PASS",
+      "evidence": "expanded=[false,true,false,false,false,false]"
+    },
+    {
+      "id": "F3",
+      "area": "mobile375",
+      "requirement": "FAQ aria-controls ids resolve to panel elements",
+      "status": "PASS",
+      "evidence": "6 accordion buttons: \"How do I book a snow c\"→?, \"When will you come aft\"→?, \"How much does it cost?\"→?, \"Do you use a snowblowe\"→?, \"What if I'm not happy \"→?, \"Which areas do you cov\"→?"
+    },
+    {
+      "id": "F4",
+      "area": "mobile375",
+      "requirement": "FAQ panels expose role=region",
+      "status": "PASS",
+      "evidence": "6/6"
+    },
+    {
+      "id": "F5",
+      "area": "mobile375",
+      "requirement": "FAQ triggers >= 52px tall and >= 18px text",
+      "status": "PASS",
+      "evidence": "6 triggers, min h 62px, min fs 18px"
+    },
+    {
+      "id": "F6",
+      "area": "mobile375",
+      "requirement": "closed FAQ panels contain no focusable elements",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A1",
+      "area": "mobile375",
+      "requirement": "no focusable elements inside aria-hidden containers",
+      "status": "PASS",
+      "evidence": "none"
+    },
+    {
+      "id": "A2",
+      "area": "mobile375",
+      "requirement": "landmarks header/main/footer/nav present with accessible nav name",
+      "status": "PASS",
+      "evidence": "navs: Main navigation, Mobile navigation, Footer navigation"
+    },
+    {
+      "id": "A3",
+      "area": "mobile375",
+      "requirement": "decorative SVG icons aria-hidden or labelled",
+      "status": "PASS",
+      "evidence": "67 svgs"
+    },
+    {
+      "id": "E1",
+      "area": "mobile375",
+      "requirement": "no console errors, page errors or unexpected failed requests",
+      "status": "PASS",
+      "evidence": "expected/labelled 404s: none; console errors: 0"
+    },
+    {
+      "id": "R1",
+      "area": "mobile375",
+      "requirement": "prefers-reduced-motion: reduce leaves no animations/transitions > 50ms and no smooth scrolling",
+      "status": "PASS",
+      "evidence": "matches=true, animated=0, scrollBehavior=auto/auto"
+    },
+    {
+      "id": "V11",
+      "area": "mobile375",
+      "requirement": "all content visible after scroll (no scroll-reveal elements stuck hidden)",
+      "status": "PASS",
+      "evidence": "none hidden"
+    }
+  ],
+  "summary": {
+    "pass": 107,
+    "fail": 0,
+    "warn": 2
+  }
+}
